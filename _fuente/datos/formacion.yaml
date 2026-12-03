@@ -1,0 +1,77 @@
+# FORMACIÓN DE INVESTIGADORES (datos de accedaCRIS, 3/12/2026)
+# tesis: tesis doctorales dirigidas (con autor). universidad: solo si no es la ULPGC.
+# trabajos_fin: TFG y TFM recientes (sin nombre del estudiante). tipo: tfg | tfm
+# Para añadir uno, copia un bloque y pégalo arriba.
+
+tesis:
+- año: 2016
+  titulo: Serotonina y ritmos circadianos en la fisiología mamaria
+  autor: Aridany Suárez Trujillo
+  url: https://accedacris.ulpgc.es/handle/10553/24489
+- año: 2013
+  titulo: Efecto de la frecuencia de ordeño sobre la producción, fraccionamiento y parámetros de calidad de la leche en las cabras canarias
+  autor: Alexandr Torres Krupij
+  url: https://accedacris.ulpgc.es/handle/10553/11246
+- año: 2013
+  titulo: Influencia de la dieta de los corderos sobre el sistema inmune de los mismos
+  autor: Lorenzo Enrique Hernández Castellano
+  url: https://accedacris.ulpgc.es/handle/10553/11314
+- año: 2013
+  titulo: Estudio de las características de la canal y de la carne en cabritos de raza Murciano-Granadina
+  autor: Pedro Zurita Herrera
+  universidad: Universidad de Córdoba
+  url:
+- año: 2012
+  titulo: 'Estudio de la calidad de la canal y de la carne de dos razas ovinas locales: la raza Canaria y la raza Canaria de pelo'
+  autor: María de los Ángeles Camacho Pérez
+  universidad: Universidad de La Laguna
+  url:
+- año: 2012
+  titulo: 'Células somáticas y extracción con CO₂ supercrítico: perfeccionamiento para la producción de queso de cabra bajo en grasa'
+  autor: Davinia Sánchez Macías
+  url: https://accedacris.ulpgc.es/handle/10553/7145
+- año: 2011
+  titulo: 'Aproximación al empleo de microalgas marinas en la producción de rumiantes neonatos: repercusiones sobre la inmunidad y calidad de los productos'
+  autor: Isabel Moreno Indias
+  url: https://accedacris.ulpgc.es/handle/10553/7144
+- año: 2005
+  titulo: 'Inmunidad humoral y celular en ganado caprino: uso de calostros alternativos, conservación e higienización del calostro y efecto de la inclusión de ácido linoleico conjugado en la dieta'
+  autor: Noemí Castro Navarro
+  url: https://accedacris.ulpgc.es/handle/10553/7107
+trabajos_fin:
+- año: 2026
+  tipo: tfg
+  titulo: Effects of the kidding on heart rate variability as a welfare indicator in goats
+  url: https://accedacris.ulpgc.es/handle/10553/173432
+- año: 2025
+  tipo: tfm
+  titulo: Parámetros hematológicos alrededor del parto en cabra Majorera
+  url: https://accedacris.ulpgc.es/handle/10553/140953
+- año: 2025
+  tipo: tfg
+  titulo: Using Kluyveromyces marxianus for biotechnological valorization of goat milk whey
+  url: https://accedacris.ulpgc.es/handle/10553/143634
+- año: 2024
+  tipo: tfm
+  titulo: Uso del ozono como agente higienizante del calostro caprino
+  url: https://accedacris.ulpgc.es/handle/10553/133892
+- año: 2024
+  tipo: tfg
+  titulo: Quality determination of fresh, refrigerated, frozen and refrozen goat colostrum using an optical and BRIX refractometer
+  url: https://accedacris.ulpgc.es/handle/10553/134151
+- año: 2023
+  tipo: tfg
+  titulo: Goat shape's and color's preferences in environmental enrichment
+  url: https://accedacris.ulpgc.es/handle/10553/128175
+- año: 2023
+  tipo: tfg
+  titulo: Effect of dietary oils on growth, blood parameters and carcass quality in canarian goat kids
+  url: https://accedacris.ulpgc.es/handle/10553/125773
+- año: 2023
+  tipo: tfm
+  titulo: Relación del recuento de células somáticas en leche de ganado caprino con su composición química, cinética de ordeño y morfología de la ubre, implicaciones para el diagnóstico de mastitis subclínica
+  url: https://accedacris.ulpgc.es/handle/10553/126585
+- año: 2023
+  tipo: tfg
+  titulo: 'Small Ruminant Hoof Inspection as Animal Welfare Indicator: Gran Canaria Study'
+  url: https://accedacris.ulpgc.es/handle/10553/125749

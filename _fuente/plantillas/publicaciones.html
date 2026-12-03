@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block titulo %}{{ U.archivo_titulo|t(lang) }} · {{ S.persona.nombre }}{% endblock %}
+{% block contenido %}
+<section class="band archivo">
+  <p><a href="index.html">← {{ U.volver|t(lang) }}</a></p>
+  <h1 class="sec">{{ U.archivo_titulo|t(lang) }}</h1>
+  <p class="intro">{{ U.archivo_intro|t(lang) }}</p>
+  <div class="filtros" role="group">
+    <label for="f-año">{{ U.filtro_año|t(lang) }}</label>
+    <select id="f-año">
+      <option value="">{{ U.todos|t(lang) }}</option>
+      {% for a in años %}<option>{{ a }}</option>{% endfor %}
+    </select>
+    <span class="f-eti" id="f-l-eti">{{ U.filtro_linea|t(lang) }}</span>
+    <div class="chips" role="group" aria-labelledby="f-l-eti">
+      <button type="button" data-l="" aria-pressed="true">{{ U.todas|t(lang) }}</button>
+      {% for l in S.lineas %}<button type="button" data-l="{{ l.id }}" aria-pressed="false">{{ l.nombre|t(lang) }}</button>{% endfor %}
+    </div>
+    <p class="cuenta" aria-live="polite"><span id="n">{{ P|length }}</span> {{ U.mostrando|t(lang) }}</p>
+  </div>
+  {%- for a in años %}
+  <section class="grupo" data-y="{{ a }}">
+    <h2 class="año-g">{{ a }}</h2>
+    <ol class="art">
+    {%- for p in P if p.año == a %}
+      <li data-l="{{ p.lineas|join(' ') }}">
+        <div>
+          <h3>{{ enlace(p.enlace, p.titulo) }}</h3>
+          <p class="rev">{{ p.revista or (U.sin_revista|t(lang)) }}{% if p.doi %} · <span class="doi">doi:{{ p.doi }}</span>{% endif %}</p>
+          {%- if p.video %}<p class="vid"><a href="{{ p.video }}">▶ {{ U.ver_video|t(lang) }}</a></p>{% endif %}
+          {%- if p.que_encontramos %}<p class="qe"><strong>{{ U.que_encontramos|t(lang) }}</strong> {{ p.que_encontramos|t(lang) }}</p>{% endif %}
+        </div>
+      </li>
+    {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</section>
+{% endblock %}
+{% block script %}<script src="{{ raiz }}js/archivo.js"></script>{% endblock %}

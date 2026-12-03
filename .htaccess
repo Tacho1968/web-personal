@@ -1,0 +1,4 @@
+# Las carpetas de trabajo no se sirven en la web
+RedirectMatch 404 ^/_fuente(/|$)
+RedirectMatch 404 ^/\.git(/|$)
+RedirectMatch 404 ^/README\.md$

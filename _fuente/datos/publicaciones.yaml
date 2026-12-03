@@ -1,0 +1,991 @@
+# PUBLICACIONES CIENTÍFICAS
+# Importadas de ORCID (0000-0002-4426-0678) el 3/12/2026. Solo artículos en revistas científicas.
+# Para AÑADIR un artículo: copia un bloque, pégalo arriba del todo y cambia los datos.
+#   año, mes (opcional), titulo (original), revista, doi (sin https://doi.org/)
+#   lineas: una o varias de [calostro, productos, bienestar]  (vacía = solo en el archivo)
+#   que_encontramos: frase opcional en es / en / zh
+#   video: enlace opcional al vídeo resumen
+# La web ordena por fecha: los tres más recientes salen solos en la portada.
+# NOTA: las líneas se asignaron automáticamente por palabras del título. Revísalas.
+
+- año: 2026
+  titulo: High‐Starch Diet Prepartum Enhances IgG Concentration in Goat Colostrum Without Affecting the Transfer of Passive Immunity
+  revista: Journal of Animal Physiology and Animal Nutrition
+  doi: 10.1111/jpn.70089
+  lineas:
+  - calostro
+  mes: 9
+  que_encontramos:
+    es: Una dieta rica en almidón antes del parto aumenta la IgG del calostro de cabra, aunque no mejora la transferencia de inmunidad pasiva al cabrito.
+    en: A high-starch prepartum diet raises IgG in goat colostrum, but does not improve passive immunity transfer to the kid.
+    zh: 产前高淀粉日粮可提高山羊初乳中的IgG浓度，但不会改善羔羊的被动免疫转移。
+- año: 2026
+  titulo: Dietary DHA-rich algae supplementation enhances the fatty acid composition in goat kids meat
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2026.2614490
+  lineas:
+  - productos
+  que_encontramos:
+    es: Suplementar la dieta con algas ricas en DHA mejora el perfil de ácidos grasos de la carne de cabrito.
+    en: Supplementing the diet with DHA-rich algae improves the fatty acid profile of goat kid meat.
+    zh: 在日粮中添加富含DHA的藻类可改善山羊羔肉的脂肪酸组成。
+- año: 2026
+  titulo: 'Factors influencing small ruminant colostrum quality: A comprehensive review from 2020 to present'
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2026.107750
+  video: https://accedacris.ulpgc.es/handle/10553/160783
+  lineas:
+  - calostro
+  que_encontramos:
+    es: Revisamos lo publicado desde 2020 sobre los factores que determinan la calidad del calostro en ovejas y cabras.
+    en: We review what has been published since 2020 on the factors that determine colostrum quality in sheep and goats.
+    zh: 我们综述了2020年以来关于影响绵羊和山羊初乳质量因素的研究。
+- año: 2025
+  titulo: 'Balancing culinary excellence with ethical responsibility: A scientific perspective on animal welfare in gastronomy'
+  revista: International Journal of Gastronomy and Food Science
+  doi: 10.1016/j.ijgfs.2025.101203
+  video: https://accedacris.ulpgc.es/handle/10553/159538
+  lineas:
+  - productos
+  - bienestar
+  mes: 6
+- año: 2025
+  titulo: Enhancing Immunoglobulin G Goat Colostrum Determination Using Color-Based Techniques and Data Science
+  revista: Animals
+  doi: 10.3390/ani15010031
+  video: https://accedacris.ulpgc.es/handle/10553/159687
+  lineas:
+  - calostro
+- año: 2025
+  titulo: 'Review: Mammary gland physiology and modulation during colostrogenesis in dairy goats'
+  revista: Animal
+  doi: 10.1016/j.animal.2025.101487
+  lineas:
+  - calostro
+- año: 2024
+  titulo: Intramammary administration of lipopolysaccharides at parturition does not affect the transfer of passive immunity in goat kids
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2024-25073
+  lineas:
+  - calostro
+  mes: 11
+- año: 2024
+  titulo: Efecto del manejo alimenticio en cabritos lactantes de raza Payoya sobre las concentraciones del retinol en la grasa y calidad de la carne
+  revista: ITEA-Información Técnica Económica Agraria
+  doi: 10.12706/itea.2023.019
+  lineas:
+  - productos
+  mes: 1
+- año: 2024
+  titulo: Effects of pain on the facial expressions of goat kids
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2024.2343057
+  video: https://accedacris.ulpgc.es/handle/10553/159183
+  lineas:
+  - bienestar
+- año: 2024
+  titulo: Intramammary administration of lipopolysaccharides at parturition enhances immunoglobulin concentration in goat colostrum
+  revista: Animal
+  doi: 10.1016/j.animal.2024.101082
+  lineas:
+  - calostro
+- año: 2023
+  titulo: Colostrum Quality in Different Goat Breeds Reared in Northern Italy
+  revista: Animals
+  doi: 10.3390/ani13193146
+  lineas:
+  - calostro
+- año: 2023
+  titulo: Goat lactation research as a gateway for the development of the dairy goat industry
+  revista: Animal Frontiers
+  doi: 10.1093/af/vfad005
+  lineas:
+  - calostro
+- año: 2023
+  titulo: 'Goat mammary gland metabolism: An integrated Omics analysis to unravel seasonal weight loss tolerance'
+  revista: Journal of Proteomics
+  doi: 10.1016/j.jprot.2023.105009
+  lineas:
+  - calostro
+- año: 2023
+  titulo: 'Invited review. Milk clotting enzymes: A transcendental decision in goat´s milk cheese quality'
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2023.107147
+  video: https://accedacris.ulpgc.es/handle/10553/159870
+  lineas:
+  - productos
+- año: 2022
+  titulo: 'Extensive Sheep and Goat Production: The Role of Novel Technologies towards Sustainability and Animal Welfare'
+  revista: Animals
+  doi: 10.3390/ani12070885
+  lineas:
+  - bienestar
+- año: 2022
+  titulo: Retinol and α-tocopherol contents, fat color, and lipid oxidation as traceability tools of the feeding system in suckling payoya kids
+  revista: Animals
+  doi: 10.3390/ani12010104
+  lineas:
+  - productos
+- año: 2022
+  titulo: Study of the influence of genotype and rearing method on muscle fibre characteristics in suckling goat kids
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2022.2043875
+  lineas:
+  - productos
+- año: 2021
+  titulo: Horn bud size of dairy-bred and suckler-bred calves at time of disbudding
+  revista: Irish Veterinary Journal
+  doi: 10.1186/s13620-021-00196-0
+  lineas:
+  - bienestar
+- año: 2021
+  titulo: 'How management system affects the concentration of retinol and α-tocopherol in plasma and milk of payoya lactating goats: Possible use as traceability biomarkers'
+  revista: Animals
+  doi: 10.3390/ani11082326
+  lineas:
+  - calostro
+  - productos
+- año: 2021
+  titulo: Influence of the use of milk replacers on carcass characteristics of suckling kids from eight spanish goat breeds
+  revista: Animals
+  doi: 10.3390/ani11113300
+  lineas:
+  - productos
+- año: 2020
+  titulo: Effect of rearing system on the straight and branched fatty acids of goat milk and meat of suckling kids
+  revista: Foods
+  doi: 10.3390/foods9040471
+  lineas:
+  - productos
+- año: 2020
+  titulo: Milk replacer supplementation with docosahexaenoic acid from microalgae does not affect growth and immune status in goat kids
+  revista: Animals
+  doi: 10.3390/ani10071233
+  lineas:
+  - calostro
+- año: 2020
+  titulo: 'Short communication: Red deer (Cervus elaphus) colostrum during its transition to milk'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2019-17779
+  lineas:
+  - calostro
+- año: 2020
+  titulo: 'Somatic cells: A potential tool to accelerate low-fat goat cheese ripening'
+  revista: International Dairy Journal
+  doi: 10.1016/j.idairyj.2019.104598
+  lineas:
+  - calostro
+  - productos
+- año: 2020
+  titulo: 'The application of omics in ruminant production: a review in the tropical and sub-tropical animal production context'
+  revista: Journal of Proteomics
+  doi: 10.1016/j.jprot.2020.103905
+  lineas: []
+- año: 2020
+  titulo: 'Understanding seasonal weight loss tolerance in dairy goats: A transcriptomics approach'
+  revista: BMC Genomics
+  doi: 10.1186/s12864-020-06968-2
+  lineas: []
+- año: 2020
+  titulo: Use of glycerol and propylene glycol as additives in heat-treated goat colostrum
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2019-17535
+  lineas:
+  - calostro
+  - bienestar
+- año: 2019
+  titulo: Antimicrobial drug usage from birth to 180 days of age in Irish dairy calves and in suckler beef calves
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2019.1665525
+  lineas: []
+- año: 2019
+  titulo: Carcase and meat quality of Blanca Andaluza kids fed exclusively with milk from their dams under organic and conventional grazing-based management systems
+  revista: Italian Journal of Animal Science
+  doi: 10.1080/1828051x.2019.1638317
+  lineas:
+  - productos
+- año: 2019
+  titulo: Carcass characteristics and meat quality of conventionally and organically reared suckling dairy goat kids of the Payoya breed
+  revista: Annals of Animal Science
+  doi: 10.2478/aoas-2019-0047
+  lineas:
+  - productos
+- año: 2019
+  titulo: Effect of the rearing system on the color of four muscles of suckling kids
+  revista: Food Science and Nutrition
+  doi: 10.1002/fsn3.994
+  lineas:
+  - productos
+- año: 2019
+  titulo: Influence of the use of milk replacers and pH on the texture profiles of raw and cooked meat of suckling kids
+  revista: Foods
+  doi: 10.3390/foods8110589
+  lineas:
+  - productos
+- año: 2019
+  titulo: Influence of treatment and refrigeration time on antimicrobial activity of goat and sheep colostrum
+  revista: Journal of Dairy Research
+  doi: 10.1017/s0022029919000657
+  lineas:
+  - calostro
+- año: 2019
+  titulo: Sheep and goats raised in mixed flocks have diverse immune status around parturition
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2019-16731
+  lineas:
+  - calostro
+- año: 2019
+  titulo: 'Short communication: Differences in distribution of serotonin receptor subtypes in the mammary gland of sheep, goats, and cows during lactation and involution'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2018-15328
+  lineas:
+  - calostro
+- año: 2019
+  titulo: Volatile organic compounds and consumer preference for meat from suckling goat kids raised with natural or replacers milk
+  revista: Italian Journal of Animal Science
+  doi: 10.1080/1828051x.2019.1646107
+  lineas:
+  - productos
+- año: 2019
+  titulo: Web-based survey of consumer preferences for the visual appearance of meat from suckling kids
+  revista: Italian Journal of Animal Science
+  doi: 10.1080/1828051x.2019.1649990
+  lineas:
+  - productos
+- año: 2018
+  titulo: Blood immune transcriptome analysis of artificially fed dairy calves and naturally suckled beef calves from birth to 7 days of age
+  revista: Scientific Reports
+  doi: 10.1038/s41598-018-33627-0
+  lineas:
+  - calostro
+  mes: 10
+- año: 2018
+  titulo: Use of clinic refractometer at farm as a tool to estimate the IgG content in goat colostrum
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2018.1546585
+  lineas:
+  - calostro
+  mes: 1
+- año: 2018
+  titulo: Consumer visual appraisal and shelf life of leg chops from suckling kids raised with natural milk or milk replacer
+  revista: Journal of the Science of Food and Agriculture
+  doi: 10.1002/jsfa.8758
+  lineas: []
+- año: 2018
+  titulo: Effect of passive transfer status on response to a glycoprotein E (gE)-negative bovine herpesvirus type 1 (BoHV-1) and bovine respiratory syncytial virus (BRSV) vaccine and weaning stress in pre-weaned
+    dairy calves
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2017.1422257
+  lineas:
+  - calostro
+  - bienestar
+- año: 2017
+  titulo: Comparison of single radial immunodiffusion and ELISA for the quantification of immunoglobulin G in bovine colostrum, milk and calf sera
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2017.1394860
+  lineas:
+  - calostro
+- año: 2017
+  titulo: Mammary gland and milk fatty acid composition of two dairy goat breeds under feed-restriction
+  revista: Journal of Dairy Research
+  doi: 10.1017/s0022029917000371
+  lineas:
+  - calostro
+  - productos
+- año: 2017
+  titulo: Meat quality of lambs (hair and wool) slaughtered at different live weights
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2016.1205498
+  lineas:
+  - productos
+- año: 2016
+  titulo: 'A proteomics study of colostrum and milk from the two major small ruminant dairy breeds from the Canary Islands: a bovine milk comparison perspective'
+  revista: Journal of Dairy Research
+  doi: 10.1017/s0022029916000273
+  lineas:
+  - calostro
+- año: 2016
+  titulo: Interrelationships among the length of milk stasis, tight junction permeability to lactose and monovalent cations, rate of milk secretion and composition in dairy goats traditionally milked once
+    a day
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2016.03.022
+  lineas: []
+- año: 2016
+  titulo: NMR-metabolomics profiling of mammary gland secretory tissue and milk serum in two goat breeds with different levels of tolerance to seasonal weight loss
+  revista: Molecular Biosystems
+  doi: 10.1039/c5mb00851d
+  lineas:
+  - calostro
+- año: 2016
+  titulo: Proposal for standard methods and procedure for Guinea pig carcass evaluation, jointing and tissue separation
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2015.1006234
+  lineas:
+  - productos
+- año: 2016
+  titulo: 'The Goat (Capra hircus) Mammary Gland Mitochondrial Proteome: A Study on the Effect of Weight Loss Using Blue-Native PAGE and Two-Dimensional Gel Electrophoresis'
+  revista: Plos One
+  doi: 10.1371/journal.pone.0151599
+  lineas:
+  - calostro
+- año: 2016
+  titulo: 'The goat (Capra hircus) mammary gland secretory tissue proteome as influenced by weight loss: A study using label free proteomics'
+  revista: Journal of Proteomics
+  doi: 10.1016/j.jprot.2016.03.030
+  lineas:
+  - calostro
+- año: 2015
+  titulo: A mitochondrial analysis reveals distinct founder effect signatures in Canarian and Balearic goats
+  revista: Animal Genetics
+  doi: 10.1111/age.12302
+  lineas: []
+- año: 2015
+  titulo: Colostrum protein uptake in neonatal lambs examined by descriptive and quantitative liquid chromatography-tandem mass spectrometry
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2014-8143
+  lineas:
+  - calostro
+- año: 2015
+  titulo: Effect of breed (hair and wool), weight and sex on carcass quality of light lambs under intensive management
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2014.987288
+  lineas:
+  - productos
+- año: 2015
+  titulo: 'Establishment of the biochemical and endocrine blood profiles in the Majorera and Palmera dairy goat breeds: the effect of feed restriction'
+  revista: Journal of Dairy Research
+  doi: 10.1017/s0022029915000412
+  lineas: []
+- año: 2015
+  titulo: Improvement of fatty acid profiles in kid meat from Murciano-Granadina goats under semi-arid environment
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2014.928216
+  lineas:
+  - productos
+- año: 2015
+  titulo: 'The effect of colostrum period management on BW and immune system in lambs: from birth to weaning'
+  revista: Animal
+  doi: 10.1017/s175173111500110x
+  lineas:
+  - calostro
+- año: 2015
+  titulo: The effect of colostrum source (goat vs. sheep) and timing of the first colostrum feeding (2h vs. 14h after birth) on body weight and immune status of artificially reared newborn lambs
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2014-8350
+  lineas:
+  - calostro
+- año: 2015
+  titulo: The effect of milk source on body weight and immune status of lambs
+  revista: Livestock Science
+  doi: 10.1016/j.livsci.2015.02.011
+  lineas:
+  - calostro
+- año: 2014
+  titulo: Effects of Crypthecodinium cohnii, Chlorela spp. and Isochrysis galbana addition to milk replacer on goat kids and lambs growth
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2013.827579
+  lineas: []
+- año: 2014
+  titulo: Effects of oxytocin treatments on milk ejection in dairy goats traditionally milked once a day
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2014.05.010
+  lineas: []
+- año: 2014
+  titulo: 'From goat colostrum to milk: Physical, chemical, and immune evolution from partum to 90 days postpartum'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2013-6811
+  lineas:
+  - calostro
+- año: 2014
+  titulo: Short-term effects of milking frequency on milk yield, milk composition, somatic cell count and milk protein profile in dairy goats
+  revista: Journal of Dairy Research
+  doi: 10.1017/s0022029914000211
+  lineas:
+  - calostro
+  - productos
+- año: 2014
+  titulo: State-of-the-art of electronic identification techniques and applications in goats
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2014.05.012
+  lineas: []
+- año: 2014
+  titulo: 'The Colostrum Proteome, Ruminant Nutrition and Immunity: A Review'
+  revista: Current Protein & Peptide Science
+  doi: null
+  lineas:
+  - calostro
+- año: 2014
+  titulo: 'The effect of colostrum intake on blood plasma proteome profile in newborn lambs: Low abundance proteins'
+  revista: BMC Veterinary Research
+  doi: 10.1186/1746-6148-10-85
+  lineas:
+  - calostro
+- año: 2014
+  titulo: Use of microseaweeds (Chlorella pyrenoidosa) as a probiotic in dairy goats feeding
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2013.848535
+  lineas: []
+- año: 2013
+  titulo: 'Body live weight and milk production parameters in the Majorera and Palmera goat breeds from the Canary Islands: Influence of weight loss'
+  revista: Tropical Animal Health and Production
+  doi: 10.1007/s11250-013-0423-2
+  lineas: []
+- año: 2013
+  titulo: Carcass and meat quality determination as a tool to promote local meat consumption in outermost regions of Europe
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2012.742849
+  lineas:
+  - productos
+- año: 2013
+  titulo: Comparison between two milk distribution structures in dairy goats milked at different milking frequencies
+  revista: Small Ruminant Research
+  doi: 10.1016/j.smallrumres.2013.04.013
+  lineas:
+  - calostro
+- año: 2013
+  titulo: Effect of breed (wool and hair) and sex on the carcass quality of suckling lambs under intensive management
+  revista: Revista Brasileira de Zootecnia
+  doi: null
+  lineas:
+  - productos
+- año: 2013
+  titulo: Effects of addition of somatic cells to caprine milk on cheese quality
+  revista: International Dairy Journal
+  doi: 10.1016/j.idairyj.2012.10.010
+  lineas:
+  - calostro
+  - productos
+- año: 2013
+  titulo: Effects of breed and milking frequency on udder histological structures in dairy goats
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2012.739096
+  lineas:
+  - calostro
+- año: 2013
+  titulo: Effects of milking frequency on udder morphology, milk partitioning, and milk quality in 3 dairy goat breeds
+  revista: null
+  doi: 10.3168/jds.2012-5435
+  lineas:
+  - calostro
+  - productos
+- año: 2013
+  titulo: Effects of supercritical fluid extraction pressure on chemical composition, microbial population, polar lipid profile, and microstructure of goat cheese
+  revista: null
+  doi: 10.3168/jds.2012-5473
+  lineas:
+  - productos
+- año: 2013
+  titulo: Effects of three management systems on meat quality of dairy breed goat kids
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2012.739564
+  lineas:
+  - productos
+- año: 2013
+  titulo: Fatty acid composition of muscle and adipose tissues of organic and conventional Blanca Andaluza suckling kids
+  revista: Spanish Journal of Agricultural Research
+  doi: 10.5424/sjar/2013113-3809
+  lineas:
+  - productos
+- año: 2013
+  titulo: Fatty acid composition of muscle and internal fat depots of organic and conventional Payoya goat kids
+  revista: Spanish Journal of Agricultural Research
+  doi: 10.5424/sjar/2013113-3808
+  lineas:
+  - productos
+- año: 2013
+  titulo: Sensory analysis as a tool to compare imported and local meat in outermost regions of Europe
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2012.739094
+  lineas:
+  - productos
+- año: 2013
+  titulo: 'Short communication: Fractional milking distribution of immunoglobulin G and other constituents in colostrum'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.2013-6745
+  lineas:
+  - calostro
+- año: 2012
+  titulo: 'Perfil proteómico de plasma de corderos recién nacidos alimentados con calostro: resultados preliminares'
+  revista: 'Proteómica: revista de la Sociedad Española de Proteómica'
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 2012
+  titulo: Chemical composition and immune status of dairy goat colostrum fractions during the first 10 h after partum
+  revista: null
+  doi: 10.1016/j.smallrumres.2011.09.015
+  lineas:
+  - calostro
+- año: 2012
+  titulo: 'Docosahexaenoic acid in the goat kid diet: Effects on immune system and meat quality'
+  revista: Journal of Animal Science
+  doi: 10.2527/jas2011-4351
+  lineas:
+  - calostro
+  - productos
+- año: 2012
+  titulo: Effect of electronic identification with ruminal bolus on growth parameters and stomach development in young goat kids
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2012.692331
+  lineas: []
+- año: 2012
+  titulo: 'Host-Feeding Pattern of Culex theileri (Diptera: Culicidae), Potential Vector of Dirofilaria immitis in the Canary Islands, Spain'
+  revista: Journal of Medical Entomology
+  doi: 10.1603/me12081
+  lineas:
+  - bienestar
+- año: 2012
+  titulo: Sensory analysis of full-, reduced- and low-fat cheese elaborated with raw goat milk
+  revista: null
+  doi: 10.1080/09712119.2011.633880
+  lineas:
+  - productos
+- año: 2012
+  titulo: 'The complement system of the goat: Haemolytic assays and isolation of major proteins'
+  revista: null
+  doi: 10.1186/1746-6148-8-91
+  lineas: []
+- año: 2012
+  titulo: The effect of diet and DHA addition on the sensory quality of goat kid meat
+  revista: null
+  doi: 10.1016/j.meatsci.2011.08.004
+  lineas:
+  - productos
+- año: 2011
+  titulo: Differences on meat quality of local cattle breed from outermost EU zone vs. commercial
+  revista: null
+  doi: 10.1080/09712119.2011.624973
+  lineas:
+  - productos
+- año: 2011
+  titulo: Do secretions from the uropygial gland of birds attract biting midges and black flies?
+  revista: null
+  doi: 10.1007/s00436-011-2436-y
+  lineas: []
+- año: 2011
+  titulo: Effect of milking frequency on milk immunoglobulin concentration (IgG, IgM and IgA) and chitotriosidase activity in Majorera goats
+  revista: null
+  doi: 10.1016/j.smallrumres.2011.03.021
+  lineas:
+  - calostro
+- año: 2011
+  titulo: Effects of extensive system versus semi-intensive and intensive systems on growth and carcass quality of dairy kids
+  revista: Revista Brasileira De Zootecnia
+  doi: 10.1590/s1516-35982011001100045
+  lineas:
+  - productos
+- año: 2011
+  titulo: Effects of feeding management and time of day on the occurrence of self-suckling in dairy goats
+  revista: null
+  doi: 10.1136/vr.c6483
+  lineas: []
+- año: 2011
+  titulo: Effects of induced parturition in goats on immunoglobulin G and chitotriosidase activity in colostrum and plasma and on plasma concentrations of prolactin
+  revista: null
+  doi: 10.1016/j.domaniend.2010.12.001
+  lineas:
+  - calostro
+- año: 2011
+  titulo: Lipolysis and proteolysis profiles of fresh artisanal goat cheese made with raw milk with 3 different fat contents
+  revista: null
+  doi: 10.3168/jds.2011-4423
+  lineas:
+  - productos
+- año: 2011
+  titulo: 'Management effects on colostrogenesis in small ruminants: A review'
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2011.581625
+  lineas:
+  - calostro
+- año: 2011
+  titulo: Multivariate analysis of meat production traits in Murciano-Granadina goat kids
+  revista: null
+  doi: 10.1016/j.meatsci.2011.01.025
+  lineas:
+  - productos
+- año: 2011
+  titulo: Sodium dodecyl sulfate reduces bacterial contamination in goat colostrum without negative effects on immune passive transfer in goat kids
+  revista: null
+  doi: 10.3168/jds.2010-3624
+  lineas:
+  - calostro
+- año: 2011
+  titulo: The effects of modified atmosphere packaging on goat kid meat quality
+  revista: null
+  doi: 10.1080/09712119.2011.621533
+  lineas:
+  - productos
+- año: 2011
+  titulo: Trends in goat research, a review
+  revista: null
+  doi: 10.1080/09712119.2011.637362
+  lineas: []
+- año: 2010
+  titulo: Effect of milk fat content on goat cheese proteolysis elaborated with the traditional method
+  revista: Journal of Dairy Science
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2010
+  titulo: Influence of animal gender and production system on the carcass characteristics of goats of the Blanca Serrana Andaluza breed
+  revista: Revista Brasileira de Zootecnia
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2010
+  titulo: Influência do sexo do animal e do sistema de produção nas características de carcaça de caprinos da raça Blanca Serrana Andaluza,Influence of animal gender and production system on the carcass
+    characteristics of goats of the Blanca Serrana Andaluza breed
+  revista: Revista Brasileira De Zootecnia
+  doi: 10.1590/s1516-35982010000200022
+  lineas:
+  - productos
+- año: 2010
+  titulo: Effect of addition of soybean trypsin inhibitor to colostrum on immunological status in goat kids
+  revista: null
+  doi: 10.1111/j.1439-0396.2008.00885.x
+  lineas:
+  - calostro
+- año: 2010
+  titulo: Physicochemical analysis of full-fat, reduced-fat, and low-fat artisan-style goat cheese
+  revista: null
+  doi: 10.3168/jds.2010-3193
+  lineas:
+  - productos
+- año: 2010
+  titulo: Suitability of electronic mini-boluses for the early identification of goat kids and effects on growth performance and development of the reticulorumen
+  revista: null
+  doi: 10.2527/jas.2010-3070
+  lineas: []
+- año: 2010
+  titulo: The effects of storage temperature on goat milk somatic cell count using the DeLaval counter
+  revista: null
+  doi: 10.1007/s11250-010-9586-2
+  lineas:
+  - calostro
+- año: 2009
+  titulo: Effects of various packaging systems on the quality characteristic of goat meat
+  revista: Asian-Australasian Journal of Animal Sciences
+  doi: 10.5713/ajas.2009.80488
+  lineas:
+  - productos
+  mes: 1
+- año: 2009
+  titulo: The effects of the milking frequency and milk production levels on milk partitioning in Tinerfeña dairy goats
+  revista: Milchwissenschaft
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 2009
+  titulo: Effect of colostrum immunoglobulin concentration on immunity in Majorera goat kids
+  revista: null
+  doi: 10.3168/jds.2008-1586
+  lineas:
+  - calostro
+- año: 2009
+  titulo: Effects of a reputed immunostimulant on the innate immune system of goat kids
+  revista: null
+  doi: 10.1016/j.smallrumres.2009.06.016
+  lineas:
+  - calostro
+- año: 2009
+  titulo: Effects of newborn characteristics and length of colostrum feeding period on passive immune transfer in goat kids
+  revista: null
+  doi: 10.3168/jds.2008-1397
+  lineas:
+  - calostro
+- año: 2009
+  titulo: Farm and factory production of goat cheese whey results in distinct chemical composition
+  revista: null
+  doi: 10.3168/jds.2009-2215
+  lineas:
+  - productos
+- año: 2009
+  titulo: Preliminary study on the use of a Teladorsagia circumcincta bulk milk ELISA test in dairy goats under experimental conditions
+  revista: null
+  doi: 10.1016/j.vetpar.2009.09.039
+  lineas: []
+- año: 2008
+  titulo: Effects of milk replacer supplementation with Conjugated Linoleic Acid and Live Weight at Slaughter on growth and carcass and meat quality of kids
+  revista: Journal of Animal and Veterinary Advances
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2008
+  titulo: Effects of three different pre-milking teat preparations on bacteriological and iodine milk content and skin udder condition in Majorera goats
+  revista: Milchwissenschaft
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 2008
+  titulo: Sensorial characteristics of the blanca serrana andaluza goat meat
+  revista: Archivos de zootecnia
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2008
+  titulo: Chitotriosidase activity in goat blood and colostrum
+  revista: null
+  doi: 10.3168/jds.2007-0826
+  lineas:
+  - calostro
+- año: 2008
+  titulo: Effects of the frequency of milking and lactation stage on milk fractions and milk composition in Tinerfena dairy goats
+  revista: null
+  doi: 10.1016/j.smallrumres.2007.11.004
+  lineas:
+  - calostro
+  - productos
+- año: 2008
+  titulo: Sensorial characteristics of the blanca serrana andaluza goat meat,Perfil sensorial de la carne de cabritos de la raza blanca serrana andaluza
+  revista: Archivos de Zootecnia
+  doi: null
+  lineas:
+  - productos
+- año: 2008
+  titulo: 'Short communication: Apoptosis regulates passive immune transfer in newborn kids'
+  revista: null
+  doi: 10.3168/jds.2007-0814
+  lineas:
+  - calostro
+- año: 2008
+  titulo: The effects of diet and age on serum complement system activity in goat kids
+  revista: null
+  doi: 10.1016/j.livsci.2008.03.004
+  lineas: []
+- año: 2007
+  titulo: Caracterización racial de la conducta sexual en chivos canarios
+  revista: Archivos de zootecnia
+  doi: null
+  lineas: []
+  mes: 1
+- año: 2007
+  titulo: Correlaciones entre gestos de conducta sexual de chivos canarios
+  revista: Archivos de zootecnia
+  doi: null
+  lineas: []
+  mes: 1
+- año: 2007
+  titulo: Effect of heat and high-pressure treatments on microbiological quality and immunoglobulin G stability of caprine Colostrum
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.s0022-0302(07)71567-9
+  lineas:
+  - calostro
+  - bienestar
+  mes: 1
+- año: 2007
+  titulo: Effects of smoking on surface colour and texture of traditional goat cheeses
+  revista: Journal of Animal and Veterinary Advances
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2007
+  titulo: The influence of artificial rearing and live weight at slaughter on kid carcass characteristics
+  revista: Journal of Animal and Veterinary Advances
+  doi: null
+  lineas:
+  - productos
+  mes: 1
+- año: 2007
+  titulo: Chitotriosidase activity in blood and colostrum at peripartum period in goats
+  revista: Journal of Dairy Science
+  doi: null
+  lineas:
+  - calostro
+- año: 2007
+  titulo: Effect of dietary conjugated linoleic acid on serum levels of N2O5 and L-citrulline in goat kids
+  revista: null
+  doi: 10.1016/j.smallrumres.2005.11.009
+  lineas: []
+- año: 2007
+  titulo: 'Short communication: Addition of milk replacer to colostrum whey: Effect on immunoglobulin G passive transfer in Majorera kids'
+  revista: null
+  doi: 10.3168/jds.2006-624
+  lineas:
+  - calostro
+- año: 2006
+  titulo: Evaluation of the effect of rennet type on the texture and colour of goats cheese
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2006.9706609
+  lineas:
+  - productos
+  mes: 1
+- año: 2006
+  titulo: Intake Behaviour and Digestive Eff ects of Electronic Identification with Ruminal Bolus in Adult Goats
+  revista: Journal of Animal and Veterinary Advances
+  doi: null
+  lineas:
+  - bienestar
+  mes: 1
+- año: 2006
+  titulo: 'Short communication: Correlations between udder morphology, milk yield, and milking ability with different milking frequencies in dairy goats'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.s0022-0302(06)72276-7
+  lineas:
+  - calostro
+  mes: 1
+- año: 2006
+  titulo: Effects of the number of lactations and litter size on chemical composition and physical characteristics of goat colostrum
+  revista: null
+  doi: 10.1016/j.smallrumres.2005.03.016
+  lineas:
+  - calostro
+- año: 2006
+  titulo: The influence of dietary conjugated linoleic acid on blood serum and colostrum immunoglobulin G concentration in female goats before and after parturition
+  revista: null
+  doi: 10.1111/j.1439-0396.2006.00623.x
+  lineas:
+  - calostro
+- año: 2005
+  titulo: Effects of lyophilized colostrum and different colostrum feeding regimens on passive transfer of lmmunoglobulin G in Majorera goat kids
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.s0022-0302(05)73050-2
+  lineas:
+  - calostro
+  mes: 1
+- año: 2005
+  titulo: 'Short Communication: Evaluation of a color method for testing lmmunoglobulin g concentration in goat colostrum'
+  revista: Journal of Dairy Science
+  doi: 10.3168/jds.s0022-0302(05)72849-6
+  lineas:
+  - calostro
+  mes: 1
+- año: 2005
+  titulo: 'Short communication: Evaluation of a color method for testing immunoglobulin G concentration in goat colostrum'
+  revista: Journal of Dairy Science
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 2005
+  titulo: Effects of diet and live weight at slaughter on kid meat quality
+  revista: null
+  doi: 10.1016/j.meatsci.2004.12.009
+  lineas:
+  - productos
+- año: 2004
+  titulo: Growth of milk replacer kids fed under three different managements
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.2004.9706470
+  lineas: []
+  mes: 1
+- año: 2004
+  titulo: Influencia histórica y actual de los genotipos canarios en la población caprina americana
+  revista: Animal Genetic Resources Information (AGRI)
+  doi: null
+  lineas: []
+  mes: 1
+- año: 2004
+  titulo: Effect of colostrum administration practices on serum IgG in goat kids
+  revista: null
+  doi: 10.1016/j.livprodsci.2004.06.006
+  lineas:
+  - calostro
+- año: 2004
+  titulo: Passive transfer of immunity in kid goats fed refrigerated and frozen goat colostrum and commercial sheep colostrum
+  revista: null
+  doi: 10.1016/j.smallrumres.2003.11.008
+  lineas:
+  - calostro
+- año: 2004
+  titulo: The effects of long-day photoperiod on growth, body composition and skin colour in immature gilthead sea bream (Sparus aurata L.)
+  revista: null
+  doi: 10.1111/j.1365-2109.2004.01126.x
+  lineas: []
+- año: 2003
+  titulo: Effects of live weight at slaughter (6, 10 and 25 kg) on kid carcass and meat quality
+  revista: null
+  doi: 10.1016/s0301-6226(03)00113-1
+  lineas:
+  - productos
+- año: 2003
+  titulo: Effects of refrigeration, freezing-thawing and pasteurization on IgG goat colostrum preservation
+  revista: null
+  doi: 10.1016/s0921-4488(02)00277-8
+  lineas:
+  - calostro
+- año: 2003
+  titulo: Growth in adult gilthead sea bream (Sparus aurata L) as a result of interference in sexual maturation by different photoperiod regimes
+  revista: null
+  doi: 10.1046/j.1365-2109.2003.00801.x
+  lineas: []
+- año: 2002
+  titulo: Starvation before slaughtering as a tool to keep freshness attributes in gilthead sea bream (Sparus aurata)
+  revista: null
+  doi: 10.1023/a:1023365025292
+  lineas: []
+- año: 2001
+  titulo: Limb myosin heavy chain isoproteins and muscle fiber types in the adult goat (Capra hircus)
+  revista: null
+  doi: 10.1002/ar.1165
+  lineas:
+  - productos
+- año: 2001
+  titulo: Prediction of kid carcass composition by use of joint dissection
+  revista: null
+  doi: 10.1016/s0301-6226(00)00204-9
+  lineas:
+  - productos
+- año: 2000
+  titulo: Origen y estado actual del cerdo negro canario
+  revista: Archivos de zootecnia
+  doi: null
+  lineas: []
+  mes: 1
+- año: 2000
+  titulo: Primary results of the effects of maternal-filial relationship absence in IgG concentrations of colostrum and kids serum
+  revista: EAAP Scientific Series
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 1999
+  titulo: Milk partitioning and milk flow rate of Canarian dairy goats under once daily or twice daily milking frequencies
+  revista: EAAP Scientific Series
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 1999
+  titulo: The effects of milking once or twice daily throughout lactation on milk production of Canarian dairy goats
+  revista: EAAP Scientific Series
+  doi: null
+  lineas:
+  - calostro
+  mes: 1
+- año: 1999
+  titulo: A note on yoghurt utilisation in artificial rearing of kids
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.1999.9706248
+  lineas: []
+- año: 1999
+  titulo: Carcass composition of canary caprine group at adult age
+  revista: Journal of Applied Animal Research
+  doi: 10.1080/09712119.1999.9706234
+  lineas:
+  - productos
+- año: 1993
+  titulo: Comparación del crecimiento de cabras de la Agrupación Caprina Canaria (ACC) desde el nacimiento hasta los seis meses, bajo dos sistemas de crianza
+  revista: Archivos de zootecnia
+  doi: null
+  lineas: []
+  mes: 1
+- año: 1993
+  titulo: Crecimiento en cabras de la Agrupación Caprina Canaria (ACC) desde los seis meses hasta el primer parto
+  revista: Archivos de Zootecnia
+  doi: null
+  lineas: []
+  mes: 1
+- año: 1992
+  titulo: Contribution to the study of Canary Black Pig
+  revista: Archivos de zootecnia
+  doi: null
+  lineas: []
+  mes: 1

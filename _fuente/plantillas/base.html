@@ -1,0 +1,65 @@
+{%- macro foto(nombre, alt, sizes="100vw", cls="", estilo="", carga="lazy") -%}
+{%- set w = anchos(nombre) -%}
+<picture class="{{ cls }}">
+  <source type="image/webp" srcset="{% for a in w %}{{ raiz }}img/{{ nombre }}-{{ a }}.webp {{ a }}w{{ ', ' if not loop.last }}{% endfor %}" sizes="{{ sizes }}">
+  <img src="{{ raiz }}img/{{ jpg(nombre) or (nombre ~ '-' ~ w[-1] ~ '.webp') }}" alt="{{ alt }}" loading="{{ carga }}" decoding="async" style="{{ estilo }}">
+</picture>
+{%- endmacro -%}
+{%- macro enlace(url, texto, cls="") -%}
+{%- if url -%}<a class="{{ cls }}" href="{{ url }}">{{ texto }}</a>{%- else -%}<span class="{{ cls }} pendiente">{{ texto }}</span>{%- endif -%}
+{%- endmacro -%}
+<!DOCTYPE html>
+<html lang="{{ 'zh-Hans' if lang == 'zh' else lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block titulo %}{{ S.persona.nombre }}{% endblock %}</title>
+<meta name="description" content="{{ S.persona.frase|t(lang) }}">
+{% for l, s in LANGS.items() %}<link rel="alternate" hreflang="{{ 'zh-Hans' if l == 'zh' else l }}" href="{{ raiz }}{{ s }}{{ pagina }}.html">
+{% endfor %}<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Public+Sans:wght@400;500;600&display=swap{% if lang == 'zh' %}&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500{% endif %}">
+<link rel="stylesheet" href="{{ raiz }}css/estilo.css">
+</head>
+<body class="l-{{ lang }}">
+<a class="saltar" href="#contenido">{{ U.saltar|t(lang) }}</a>
+<header class="cab">
+  <a class="marca" href="{{ raiz }}{{ sub }}index.html">{{ S.persona.nombre }}</a>
+  <nav aria-label="{{ U.menu|t(lang) }}" class="menu">
+    {%- set pre = '' if pagina == 'index' else 'index.html' %}
+    <a href="{{ pre }}#lineas">{{ U.nav_lineas|t(lang) }}</a>
+    <a href="{{ 'publicaciones.html' }}">{{ U.nav_pubs|t(lang) }}</a>
+    <a href="{{ pre }}#congresos">{{ U.nav_congresos|t(lang) }}</a>
+    <a href="{{ pre }}#gastronomia">{{ U.nav_gastro|t(lang) }}</a>
+    <a href="{{ pre }}#divulgacion">{{ U.nav_divul|t(lang) }}</a>
+    <a href="{{ pre }}#docencia">{{ U.nav_docencia|t(lang) }}</a>
+    <a href="{{ pre }}#iga">{{ U.nav_iga|t(lang) }}</a>
+    <a href="{{ pre }}#sobre-mi">{{ U.nav_sobre|t(lang) }}</a>
+    <a class="destacado" href="{{ pre }}#contacto">{{ U.nav_contacto|t(lang) }}</a>
+  </nav>
+  <nav class="idiomas" aria-label="{{ U.idioma|t(lang) }}">
+    {%- for l, s in LANGS.items() %}
+    <a href="{{ raiz }}{{ s }}{{ pagina }}.html" hreflang="{{ l }}" lang="{{ 'zh-Hans' if l == 'zh' else l }}"{% if l == lang %} aria-current="true"{% endif %}>{{ {'es':'ES','en':'EN','zh':'中文'}[l] }}</a>
+    {%- endfor %}
+  </nav>
+</header>
+<main id="contenido">
+{% block contenido %}{% endblock %}
+</main>
+<footer class="pie band" id="contacto">
+  <div class="pie-in">
+    <div>
+      <p class="pie-nombre">{{ S.persona.nombre_completo }}</p>
+      <p>{{ S.persona.cargo|t(lang) }}</p>
+    </div>
+    <div>
+      <h2 class="eti">{{ U.contacto|t(lang) }}</h2>
+      <p><a href="mailto:{{ S.persona.correo }}">{{ S.persona.correo }}</a><br>
+      <a href="{{ S.persona.orcid }}">ORCID 0000-0002-4426-0678</a></p>
+    </div>
+    <p class="pie-nota">{{ U.pie_datos|t(lang) }}</p>
+  </div>
+</footer>
+{% block script %}{% endblock %}
+</body>
+</html>

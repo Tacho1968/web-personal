@@ -1,0 +1,275 @@
+# ================================================================
+#  DATOS DE LA WEB — tacho.ulpgc.es
+#  Todo lo que cambia en la web está aquí (y en publicaciones.yaml).
+#  Cada texto tiene tres idiomas: es / en / zh.
+#  Un enlace vacío (url: ) no se muestra como enlace: sale como texto.
+#  Lo que va entre [corchetes] es un hueco pendiente de rellenar.
+# ================================================================
+
+persona:
+  nombre: Anastasio Argüello
+  nombre_completo: Anastasio Argüello Henríquez
+  correo: tacho@ulpgc.es
+  orcid: https://orcid.org/0000-0002-4426-0678
+  cargo:
+    es: Catedrático de Producción Animal · Universidad de Las Palmas de Gran Canaria
+    en: Full Professor of Animal Production · University of Las Palmas de Gran Canaria
+    zh: 动物生产学教授 · 大加那利岛拉斯帕尔马斯大学
+  frase:
+    es: Estudio el calostro, la leche y el bienestar de las cabras, desde la inmunidad del recién nacido hasta la calidad del queso y la carne.
+    en: I study colostrum, milk and goat welfare, from the newborn kid's immunity to the quality of cheese and meat.
+    zh: 我研究山羊的初乳、乳汁与动物福利，从新生羔羊的免疫到奶酪和肉的品质。
+
+# ---------- FOTOGRAFÍAS ----------
+# Las imágenes están en la carpeta img/. Para cambiar una foto, sustituye el
+# archivo (mismo nombre) o cambia aquí el nombre base.
+# foco_*: qué parte de la foto se mantiene al recortar (horizontal vertical, en %).
+portada:
+  imagen: hero-histologia
+  foco_escritorio: 50% 45%
+  foco_movil: 40% 50%
+  pie:
+    es: Tejido mamario de cabra en secado. Inmunohistoquímica para quitotriosidasa.
+    en: Goat mammary tissue during the dry period. Immunohistochemistry for chitotriosidase.
+    zh: 干奶期山羊乳腺组织，壳三糖苷酶免疫组化染色。
+
+# ---------- PROYECTO DESTACADO (portada) ----------
+proyecto:
+  acronimo: WELCOMEGOAT
+  referencia: PID2025-170119OB-I00
+  url: https://www.welcomegoat.ulpgc.es/en/
+  titulo:
+    es: "Más allá del bienestar: cómo el enriquecimiento ambiental mejora el calostro, la leche y la inmunidad temprana en cabritos"
+    en: "Beyond welfare: how environmental enrichment enhances colostrum, milk and early-life immunity in goat kids"
+    zh: "超越福利：环境丰富化如何改善山羊羔的初乳、乳汁与早期免疫"
+  financia:
+    es: Proyectos de Generación de Conocimiento 2025 · Agencia Estatal de Investigación
+    en: Knowledge Generation Projects 2025 · Spanish State Research Agency (AEI)
+    zh: 2025年知识生成项目 · 西班牙国家研究署（AEI）
+  lineas: [calostro, bienestar]
+
+# ---------- LÍNEAS DE INVESTIGACIÓN ----------
+# El "id" no se cambia (lo usan las publicaciones); el nombre sí.
+lineas:
+  - id: calostro
+    imagen: linea-calostro
+    nombre:
+      es: Calostro y transferencia de inmunidad pasiva
+      en: Colostrum and passive immunity transfer
+      zh: 初乳与被动免疫转移
+    texto:
+      es: Qué determina la calidad del calostro y cómo llegan los anticuerpos de la madre al cabrito en sus primeras horas de vida.
+      en: What determines colostrum quality and how maternal antibodies reach the kid in its first hours of life.
+      zh: 什么决定初乳质量，以及母体抗体如何在出生后最初几个小时内传递给羔羊。
+  - id: productos
+    imagen: linea-productos
+    nombre:
+      es: Queso, carne y leche
+      en: Cheese, meat and milk
+      zh: 奶酪、肉与乳
+    texto:
+      es: Cómo la raza, la crianza y la alimentación influyen en la calidad del queso, la carne de cabrito y la leche de cabra.
+      en: How breed, rearing and feeding shape the quality of cheese, kid meat and goat milk.
+      zh: 品种、饲养方式和日粮如何影响奶酪、山羊羔肉和羊奶的品质。
+  - id: bienestar
+    imagen: linea-bienestar
+    nombre:
+      es: Bienestar animal
+      en: Animal welfare
+      zh: 动物福利
+    texto:
+      es: Indicadores de dolor, estrés y comodidad, y su efecto sobre la salud y la producción de los rumiantes.
+      en: Indicators of pain, stress and comfort, and how they affect ruminant health and production.
+      zh: 疼痛、应激与舒适度指标，及其对反刍动物健康和生产的影响。
+
+# ---------- MÉTRICAS (actualizar a mano) ----------
+# Deja el valor vacío y se mostrará un guion.
+metricas:
+  - fuente: Google Scholar
+    url: https://scholar.google.es/citations?user=lg3DyPUAAAAJ&hl=es
+    citas: 5548
+    indice_h: 43
+    fecha: 2026-12-03
+
+# Reconocimientos que aparecen bajo la tabla de impacto.
+reconocimientos:
+  - titulo:
+      es: Entre el 2 % de los científicos más citados del mundo
+      en: Among the world's top 2% most-cited scientists
+      zh: 全球前2%高被引科学家
+    texto:
+      es: Lista Stanford–Elsevier de científicos más influyentes, por el impacto de toda la carrera.
+      en: Stanford–Elsevier list of the most influential scientists, career-long impact.
+      zh: 斯坦福–爱思唯尔全球最具影响力科学家榜单（终身科学影响力）。
+    url: https://elsevier.digitalcommonsdata.com/datasets/btchxktzyw/9
+    accion: {es: Ver la lista, en: See the list, zh: 查看榜单}
+
+# ---------- GASTRONOMÍA ----------
+gastronomia:
+  imagen: gastro-quesos
+  destacado:
+    tipo:
+      es: Artículo científico
+      en: Research article
+      zh: 学术论文
+    titulo: "Balancing culinary excellence with ethical responsibility: A scientific perspective on animal welfare in gastronomy"
+    medio: International Journal of Gastronomy and Food Science, 40, 101203 (2025)
+    url: https://doi.org/10.1016/j.ijgfs.2025.101203
+    entradilla:
+      es: La alta cocina también decide cómo se crían los animales que sirve. Una mirada científica al bienestar animal desde la gastronomía.
+      en: Fine dining also shapes how the animals it serves are raised. A scientific look at animal welfare from the gastronomic side.
+      zh: 高级烹饪也影响着所用动物的饲养方式。从美食学角度对动物福利的科学审视。
+  intro:
+    es: Soy técnico superior en Dirección de Cocina y dirijo el título propio de la ULPGC en Ciencias Gastronómicas. Aquí junto la cocina y la ciencia del producto.
+    en: I am a qualified kitchen manager (Técnico Superior en Dirección de Cocina) and direct the ULPGC programme in Gastronomic Sciences. Here I bring cooking and product science together.
+    zh: 我持有厨房管理高级技师资格，并主持拉斯帕尔马斯大学美食科学专业项目。在这里，我把烹饪与产品科学结合在一起。
+  entradas:
+    - formato: {es: Título propio, en: University programme, zh: 大学专业项目}
+      titulo:
+        es: Técnico Superior en Ciencias Gastronómicas (ULPGC)
+        en: Higher Technician in Gastronomic Sciences (ULPGC)
+        zh: 美食科学高级技师（拉斯帕尔马斯大学）
+      medio: La Provincia
+      fecha: 2024-06-23
+      url: https://www.laprovincia.es/sociedad/2024/06/23/ulpgc-implanta-titulo-gastronomia-ciencia-104067438.html
+      accion: {es: Leer la noticia, en: Read the news story, zh: 阅读新闻}
+    - formato: {es: Demostración, en: Cooking demonstration, zh: 烹饪展示}
+      titulo:
+        es: La cabra y el cabrito de Gran Canaria, con el chef Ruimán Déniz (Feria Gran Canaria Me Gusta 2021)
+        en: The goat and kid of Gran Canaria, with chef Ruimán Déniz (Gran Canaria Me Gusta fair 2021)
+        zh: 大加那利岛的山羊与羔羊，与厨师Ruimán Déniz合作（2021年Gran Canaria Me Gusta美食节）
+      medio: elDiario.es · Canarias Ahora
+      fecha: 2021-04-30
+      url: https://www.eldiario.es/canariasahora/por-fogones/cocina-producto-mano-feria-gc-gusta-2021_1_7887208.html
+      accion: {es: Leer la noticia, en: Read the news story, zh: 阅读新闻}
+    - formato: {es: Ponencia, en: Talk, zh: 演讲}
+      titulo:
+        es: II Congreso de Gastronomía Sostenible de Tenerife
+        en: 2nd Sustainable Gastronomy Congress of Tenerife
+        zh: 第二届特内里费可持续美食大会
+      medio: Canariasdiario.com
+      fecha: 2021-06-17
+      url: https://www.canariasdiario.com/el-catedratico-anastasio-arguello-ponente-en-el-ii-congreso-de-gastronomia-sostenible-de-tenerife
+      accion: {es: Leer la noticia, en: Read the news story, zh: 阅读新闻}
+
+# ---------- DIVULGACIÓN ----------
+# formato: articulo | entrevista | radio | podcast | video | conferencia
+divulgacion_imagen: divul-pint
+divulgacion_pie:
+  es: "«Exosomas, el nuevo lenguaje de las madres». Pint of Science, Las Palmas de Gran Canaria."
+  en: "“Exosomes, the new language of mothers”. Pint of Science, Las Palmas de Gran Canaria."
+  zh: "《外泌体：母亲的新语言》。Pint of Science，大加那利岛拉斯帕尔马斯。"
+# EN LOS MEDIOS: noticias sobre ti, radio, charlas, vídeos (los artículos que escribes van en divulgacion.yaml)
+divulgacion:
+  - titulo:
+      es: "Exosomas, el nuevo lenguaje de las madres"
+      en: "Exosomes, the new language of mothers"
+      zh: "外泌体：母亲的新语言"
+    medio: Pint of Science · Las Palmas de Gran Canaria
+    fecha: 2025-05
+    formato: conferencia
+    url:
+  - titulo: El canario Anastasio Argüello es el nuevo presidente de la International Goat Association
+    medio: Interempresas · Caprino
+    fecha: 2026-09-30
+    formato: noticia
+    url: https://www.interempresas.net/caprino/664714-El-canario-Anastasio-Arguello-es-el-nuevo-presidente-de-la-International-Goat-Association.html
+  - titulo: El veterinario español Anastasio Argüello, nuevo presidente de la red internacional de investigadores caprinos
+    medio: Diario Veterinario
+    fecha: 2026-09-29
+    formato: noticia
+    url: https://www.diarioveterinario.com/t/6032606/veterinario-espanol-anastasio-arguello-nuevo-presidente-red-internacional-investigadores-caprinos
+  - titulo: El camello canario y sus ganaderos (La Alpispa, Radio Canaria)
+    medio: Radio Televisión Canaria
+    fecha: 2025-01-09
+    formato: radio
+    accion: {es: Leer la noticia, en: Read the news story, zh: 阅读新闻}
+    url: https://rtvc.es/dromemilk-camel-bio-farm-celebra-el-nuevo-ano-con-tres-crias-de-camello-canario/
+# Para añadir: copia un bloque. formato: articulo | noticia | entrevista | radio | podcast | video | conferencia
+# fecha: AAAA-MM-DD (o solo el año). Los títulos en otro idioma pueden ir como texto simple.
+
+# ---------- DOCENCIA ----------
+asignaturas:
+  - nombre: Producción Animal
+    titulacion: {es: "Grado en Veterinaria · 4.º curso", en: "Degree in Veterinary Medicine · 4th year", zh: 兽医学本科 · 四年级}
+    texto:
+      es: Producción de las principales especies ganaderas, desde el manejo y la reproducción hasta el rendimiento de la explotación.
+      en: Production of the main livestock species, from management and reproduction to farm performance.
+      zh: 主要畜种的生产，从饲养管理、繁殖到养殖场生产效益。
+  - nombre: Bienestar Animal
+    titulacion: {es: "Grado en Veterinaria · 1.er curso · coordinador", en: "Degree in Veterinary Medicine · 1st year · coordinator", zh: 兽医学本科 · 一年级 · 课程负责人}
+    texto:
+      es: Etología, razas y evaluación del bienestar animal en la granja, el transporte y el sacrificio.
+      en: Ethology, breeds and the assessment of animal welfare on farm, in transport and at slaughter.
+      zh: 动物行为学、品种，以及养殖、运输和屠宰环节的动物福利评估。
+formacion_permanente:
+  - programa: Peritia et Doctrina (ULPGC)
+    curso: Vida y misterios de la vida
+  - programa: {es: "Estudios Asiáticos (ULPGC)", en: "Asian Studies (ULPGC)", zh: 亚洲研究（拉斯帕尔马斯大学）}
+    curso: Salud, Medio Ambiente y Seguridad Alimentaria en Asia
+  - programa: {es: "Título propio (ULPGC) · director", en: "ULPGC programme · director", zh: 大学专业项目 · 主任}
+    curso: {es: Técnico Superior en Ciencias Gastronómicas, en: Higher Technician in Gastronomic Sciences, zh: 美食科学高级技师}
+    url: "#gastronomia"
+
+# Simuladores 3D
+docencia:
+  - titulo:
+      es: Cabras lecheras en lotes
+      en: Dairy goats in batches
+      zh: 奶山羊分批管理
+    texto:
+      es: Simulador 3D del manejo en lotes de cabras lecheras. Muestra cómo el número de lotes de cubrición reduce las cabras improductivas y aplana la curva de producción de leche.
+      en: 3D simulator of batch management in dairy goats. Shows how the number of breeding batches reduces unproductive goats and flattens the milk production curve.
+      zh: 奶山羊分批管理三维模拟器。展示配种批次数量如何减少非生产山羊并使产奶曲线更平稳。
+    url: https://tacho1968.github.io/Goat-Farm-Simulation/
+    codigo: https://github.com/Tacho1968/Goat-Farm-Simulation
+    doi: 10.5281/zenodo.23769736
+  - titulo:
+      es: Granja de cerdas en bandas
+      en: Sow farm in weekly batches
+      zh: 母猪场周批次管理
+    texto:
+      es: Simulador 3D de una granja de cerdas en bandas semanales. Las bandas pasan por cubrición, gestación y maternidad; se ve cómo el intervalo destete-cubrición fecundante cambia los partos por cerda y año.
+      en: 3D simulator of a sow farm in weekly batch farrowing. Batches move through service, gestation and farrowing, showing how the weaning-to-conception interval changes litters per sow per year.
+      zh: 母猪场周批次分娩三维模拟器。批次依次经过配种、妊娠和分娩舍，展示断奶至受孕间隔如何影响每头母猪每年的产窝数。
+    url: https://tacho1968.github.io/Pig-Farm-Simulation/
+    codigo: https://github.com/Tacho1968/Pig-Farm-Simulation
+    doi: 10.5281/zenodo.23036094
+
+# ---------- IGA ----------
+iga:
+  imagen: retrato-iga
+  url: https://www.iga-goatworld.com/board_of_directors.html
+  texto:
+    es: Presidente de la International Goat Association (IGA) para el periodo 2026–2030. Elegido en la 14.ª International Conference on Goats, celebrada en Chongqing (China) en septiembre de 2026.
+    en: President of the International Goat Association (IGA) for 2026–2030. Elected at the 14th International Conference on Goats, held in Chongqing (China) in September 2026.
+    zh: 国际山羊协会（IGA）2026–2030年任期主席。于2026年9月在中国重庆举行的第14届国际山羊大会上当选。
+
+# ---------- SOBRE MÍ ----------
+sobre_mi:
+  retrato: retrato
+  foto_extra: trayectoria-2023
+  pie_extra:
+    es: Reconocimiento a la trayectoria investigadora destacada, ULPGC, 2023.
+    en: Award for an outstanding research career, ULPGC, 2023.
+    zh: 杰出科研生涯表彰，拉斯帕尔马斯大学，2023年。
+  bio:
+    es:
+      - Soy veterinario y catedrático de Producción Animal en la Universidad de Las Palmas de Gran Canaria, donde me formé y donde trabajo desde hace más de treinta años. Hice estancias posdoctorales en el USDA (Beltsville), la Universidad de Berna y TEAGASC (Irlanda).
+      - Mi investigación gira en torno a la cabra, sobre todo el calostro y la inmunidad del cabrito, la calidad de sus productos y su bienestar. Figuro en la lista Stanford–Elsevier del 2 % de científicos más citados del mundo. Soy coinventor del Inmunocolostrómetro, he dirigido ocho tesis doctorales y desde 2011 soy editor jefe del Journal of Applied Animal Research.
+      - También soy técnico superior en Dirección de Cocina y dirijo el título propio de la ULPGC en Ciencias Gastronómicas.
+    en:
+      - I am a veterinarian and Full Professor of Animal Production at the University of Las Palmas de Gran Canaria, where I trained and have worked for more than thirty years. I held postdoctoral positions at the USDA (Beltsville), the University of Bern and TEAGASC (Ireland).
+      - My research centres on the goat, above all colostrum and kid immunity, the quality of goat products and animal welfare. I am included in the Stanford–Elsevier list of the world's top 2% most-cited scientists. I am co-inventor of the Inmunocolostrómetro, have supervised eight PhD theses and have been Editor-in-Chief of the Journal of Applied Animal Research since 2011.
+      - I am also a qualified kitchen manager and direct the ULPGC programme in Gastronomic Sciences.
+    zh:
+      - 我是兽医，现任大加那利岛拉斯帕尔马斯大学动物生产学教授。我在这所大学求学，并已在此工作三十余年。曾在美国农业部（贝尔茨维尔）、伯尔尼大学和爱尔兰TEAGASC从事博士后研究。
+      - 我的研究以山羊为中心，尤其是初乳与羔羊免疫、山羊产品品质以及动物福利。我入选斯坦福–爱思唯尔全球前2%高被引科学家榜单。我是Inmunocolostrómetro（初乳免疫测定仪）的共同发明人，已指导八篇博士论文，并自2011年起担任《Journal of Applied Animal Research》主编。
+      - 我还持有厨房管理高级技师资格，并主持拉斯帕尔马斯大学美食科学专业项目。
+  afiliacion:
+    es: Grupo de Producción Animal y Biotecnología · Instituto Universitario de Sanidad Animal y Seguridad Alimentaria (IUSA) · Universidad de Las Palmas de Gran Canaria · 35416 Arucas, Gran Canaria
+    en: Animal Production and Biotechnology Group · University Institute of Animal Health and Food Safety (IUSA) · University of Las Palmas de Gran Canaria · 35416 Arucas, Gran Canaria, Spain
+    zh: 动物生产与生物技术研究组 · 动物卫生与食品安全大学研究所（IUSA）· 大加那利岛拉斯帕尔马斯大学 · 西班牙大加那利岛阿鲁卡斯 35416
+
+# ---------- ENLACES EXTERNOS ----------
+blog: https://goatscience.ulpgc.es

@@ -1,0 +1,937 @@
+# CONGRESOS
+# Importados de accedaCRIS (ULPGC) el 3/12/2026 y agrupados por congreso.
+# Campos: año, nombre, ambito (internacional | nacional), comunicaciones (titulo + url)
+# PONENCIAS INVITADAS: añade al congreso la línea
+#   ponencia_invitada: Título de la ponencia   (o una lista si hubo varias)
+# y aparecerá destacada en la portada y en el archivo.
+# Para AÑADIR un congreso: copia un bloque y pégalo arriba.
+
+- año: 2026
+  nombre: XIII Jornadas Iberoamericanas de Innovación Educativa en el Ámbito de las TIC y las TAC (InnoEducaTIC 2026)
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Del modelo del profesor al simulador 3D: materiales docentes interactivos creados con inteligencia artificial generativa y Three.js'
+    url:
+- año: 2026
+  nombre: XV Congreso Ibérico de Recursos Genéticos Animales
+  ambito: internacional
+  comunicaciones:
+  - titulo: Efecto de dos estrategias de alimentación sobre el crecimiento y la composición nutricional de la carne de cabritos de raza Tenerife sur
+    url: https://accedacris.ulpgc.es/handle/10553/271652
+- año: 2026
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Influencia de la alimentación sobre las características de la canal de cabritos de raza Tenerife sur
+    url: https://accedacris.ulpgc.es/handle/10553/271655
+- año: 2026
+  nombre: International Scientific Meeting on Colostrum
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of Two Pasteurization Protocols on IgG Concentration in Mare Colostrum, preliminary results
+    url: https://accedacris.ulpgc.es/handle/10553/169405
+- año: 2026
+  nombre: Foro Nacional del Caprino
+  ambito: nacional
+  ponencia_invitada: WELCOMEGOAT
+  comunicaciones:
+  - titulo: Nuevas estrategias para valorizar la carne caprina en Canarias
+    url: https://accedacris.ulpgc.es/handle/10553/271275
+  - titulo: 'Respuesta autonómica cardiaca de la cabra lechera ante el parto, la presencia humana y el ordeño: un enfoque de biologging'
+    url: https://accedacris.ulpgc.es/handle/10553/271273
+  - titulo: WELCOMEGOAT
+    url: https://accedacris.ulpgc.es/handle/10553/271262
+- año: 2025
+  nombre: XII Jornadas Iberoamericanas de Innovación Educativa en el Ámbito de las TIC y las TAC (InnoEducaTIC 2025)
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Competencias comunicativas y aprendizaje clínico: explorando el potencial formativo del video divulgativo en veterinaria'
+    url: https://accedacris.ulpgc.es/handle/10553/164079
+  - titulo: 'Evaluación de formatos de presentación: de la exposición académica al video divulgativo'
+    url: https://accedacris.ulpgc.es/handle/10553/152334
+- año: 2025
+  nombre: IGA Regional Conference
+  ambito: internacional
+  comunicaciones:
+  - titulo: Analysis of Immunoglobulin G in Goat Colostrum Using Data Science and Colour-Based Techniques
+    url: https://accedacris.ulpgc.es/handle/10553/149269
+  - titulo: 'Colour and Shape Preferences in Goat Kids: Implications for Environmental Enrichment, preliminary results'
+    url: https://accedacris.ulpgc.es/handle/10553/149400
+  - titulo: Comparative antimicrobial activity of goat cathelicidins SC5 and Bactenecin 3.4 against E. coli
+    url: https://accedacris.ulpgc.es/handle/10553/149265
+  - titulo: Evaluating the Suitability of Subcutaneous Loggers for Measuring Temperature, Activity, and Heart Rate Variability in Dairy Goats. Preliminary results
+    url: https://accedacris.ulpgc.es/handle/10553/149888
+  - titulo: Evolution of white and red blood cells in dairy goats around parturition
+    url: https://accedacris.ulpgc.es/handle/10553/149391
+  - titulo: 'Goats’ Sensory Responses to Colour and Shape: Preliminary results'
+    url: https://accedacris.ulpgc.es/handle/10553/149392
+  - titulo: Milking frequency and melatonin implants affect milk yield but not chemical composition during the dry-off period in pregnant dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/150027
+  - titulo: 'Ozone as a Sanitizing Agent for Goat Colostrum: Microbiological and Immunological Impact'
+    url: https://accedacris.ulpgc.es/handle/10553/149268
+  - titulo: Relationship Between Thermography and Rectal Temperature in Goat Kids
+    url: https://accedacris.ulpgc.es/handle/10553/149393
+  - titulo: 'Small Ruminant Hoof Inspection as an Animal Welfare Indicator: A Study in Gran Canaria'
+    url: https://accedacris.ulpgc.es/handle/10553/149815
+  - titulo: Suitability of an infrared thermometer and a finger pulse oximeter to assess animal welfare in dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/149267
+  - titulo: The suitability of infrared thermography to detect estrous in dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/150024
+  - titulo: Using saliva to determine passive immune transfer in goat ki
+    url: https://accedacris.ulpgc.es/handle/10553/150028
+- año: 2025
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of Melatonin implants during the dry-off period on blood variables in pregnant dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/149402
+  - titulo: Effect of milking frequency and melatonin implants during the dry-off period on milk yield and composition in pregnant dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/149886
+  - titulo: Prepartum high-starch diet enhances colostrum IgG concentration in dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/149887
+  - titulo: Quality determination of fresh, refrigerated, frozen and refrozen goat colostrum using a digital BRIX refractometer
+    url: https://accedacris.ulpgc.es/handle/10553/149885
+- año: 2024
+  nombre: The 2024 Biology of Lactation in Farm Animals & International Conference on Farm Animal Endocrinology
+  ambito: internacional
+  comunicaciones:
+  - titulo: Improving IgG determination in goat colostrum using colour through Artificial intelligence
+    url: https://accedacris.ulpgc.es/handle/10553/132871
+- año: 2024
+  nombre: III Congreso Andino de Ingeniería, Construcción, Tecnología e Innovación (CAICTI)
+  ambito: internacional
+  ponencia_invitada: Ciencia de datos y producción de leche
+  comunicaciones:
+  - titulo: Ciencia de datos y producción de leche
+    url: https://accedacris.ulpgc.es/handle/10553/129134
+- año: 2024
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Mammary gland modulation on metabolic and immune status of dairy goats and their offspring
+    url: https://accedacris.ulpgc.es/handle/10553/133246
+- año: 2024
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: The effect of prepartum high-starch diet on colostrum yield and serum biochemical profile in dairy goats.
+    url: https://accedacris.ulpgc.es/handle/10553/132870
+- año: 2024
+  nombre: 6th HDRF Conference
+  ambito: internacional
+  comunicaciones:
+  - titulo: Enhancing IgG goat colostrum determination using colour-based techniques and data science.
+    url: https://accedacris.ulpgc.es/handle/10553/135286
+- año: 2023
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Calidad de la leche de cabra en Canarias (España), recuento de células somáticas y colonias de gérmenes a 30º
+    url: https://accedacris.ulpgc.es/handle/10553/127265
+  - titulo: 'Los coagulantes vegetales: Una alternativa interesante en la elaboración de quesos'
+    url: https://accedacris.ulpgc.es/handle/10553/127283
+- año: 2023
+  nombre: Foro Nacional del Caprino
+  ambito: nacional
+  comunicaciones:
+  - titulo: Importancia de la elección del coagulante en la elaboración de quesos de cabra
+    url: https://accedacris.ulpgc.es/handle/10553/123758
+- año: 2023
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Goat kids are not affected by the intramammary administration of lipopolysaccharides at parturition
+    url: https://accedacris.ulpgc.es/handle/10553/124301
+  - titulo: Intramammary administration of lipopolysaccharides at parturition affects colostrum quality
+    url: https://accedacris.ulpgc.es/handle/10553/124302
+- año: 2022
+  nombre: VI Congreso de Docencia Veterinaria (VetDoc 2022)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Voluntariado en producción animal
+    url: https://accedacris.ulpgc.es/handle/10553/123752
+- año: 2022
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Apuntes sobre la posibilidad de utilizar canales maduradas de pollo y cabrito de genotipos locales en la alta cocina
+    url: https://accedacris.ulpgc.es/handle/10553/123856
+- año: 2022
+  nombre: International Scientific Meeting on Colostrum
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Bovine and caprine colostrum-derived exosomes: isolation and characterization'
+    url: https://accedacris.ulpgc.es/handle/10553/123897
+  - titulo: 'Colostrum and milk immune status in 2 autochthonous Italian goat breeds: preliminary results'
+    url: https://accedacris.ulpgc.es/handle/10553/123917
+  - titulo: Intramammary administration of lipopolysaccharides at parturition on goat immune system and colostrum composition
+    url: https://accedacris.ulpgc.es/handle/10553/123915
+- año: 2022
+  nombre: Foro Nacional del Caprino
+  ambito: nacional
+  comunicaciones:
+  - titulo: Administración intramamaria de lipopolisacáridos en cabras tras el parto no afecta el volumen y composición química del calostro o la leche durante los primeros 7 días, pero aumenta la concentración
+      de células somáticas
+    url: https://accedacris.ulpgc.es/handle/10553/123918
+- año: 2022
+  nombre: 13th International Conference on Goats (ICG)
+  ambito: internacional
+  ponencia_invitada: 'Milk clotting enzymes: a transcendental decision in goat´s milk cheese quality'
+  comunicaciones:
+  - titulo: Cynara L spp rennet origin (wild vs harvested), freshness (0 vs 1 year old) and ripening time (0 vs 7 days) effects on raw milk goat cheeses
+    url: https://accedacris.ulpgc.es/handle/10553/123497
+  - titulo: 'Goat’s milk flow during milking and its relationship with somatic cell count and milk yield and quality: Implications for subclinical mastitis'
+    url: https://accedacris.ulpgc.es/handle/10553/123500
+  - titulo: Is somatic cell count a good indicator of the microbiological quality of goat milk? The case in goats from the Canary Islands
+    url: https://accedacris.ulpgc.es/handle/10553/123496
+  - titulo: 'Milk clotting enzymes: a transcendental decision in goat´s milk cheese quality'
+    url: https://accedacris.ulpgc.es/handle/10553/123498
+  - titulo: The relationship of level of pain and facial expressions (grimace) in goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/123499
+- año: 2020
+  nombre: International Congress on the Breeding of Sheep and Goats
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Vitamin E in the diet of lactating goats: bioavailability and influence on the passive immunity of kids'
+    url: https://accedacris.ulpgc.es/handle/10553/160458
+- año: 2019
+  nombre: Congreso Nacional de Ciencia y Tecnología de los Alimentos (CyTA-CESIA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Caracterización de perfiles aromáticos de cabritos lechales de las razas canarias Majorera, Palmera y Tinerfeña alimentados con leche natural y artificial
+    url: https://accedacris.ulpgc.es/handle/10553/160459
+- año: 2019
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  ponencia_invitada: Current situation and new insights of omics applied to small ruminants
+  comunicaciones:
+  - titulo: Current situation and new insights of omics applied to small ruminants
+    url: https://accedacris.ulpgc.es/handle/10553/160456
+- año: 2018
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto del uso de lactoreemplazantes sobre los compuestos vólatiles de la carne de cabrito lehcal de ocho razas españolas
+    url: https://accedacris.ulpgc.es/handle/10553/107248
+- año: 2018
+  nombre: British Society of Animal Science (BSAS) Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Blood immune transcriptome analysis of artificially fed dairy calves and naturally suckled beef calves from birth to 7 days of age
+    url: https://accedacris.ulpgc.es/handle/10553/124217
+  - titulo: Concentrations of adiponectin, leptin, ghrelin and resistin in goat colostrum and mature milk from seven breeds
+    url: https://accedacris.ulpgc.es/handle/10553/124216
+  - titulo: Quantifying antimicrobial drug usage in calves from birth to 6 months of age on Irish suckler beef and dairy farms
+    url: https://accedacris.ulpgc.es/handle/10553/124203
+- año: 2018
+  nombre: BEEF 2018 Enhancing Knowledge
+  ambito: internacional
+  comunicaciones:
+  - titulo: Antimicrobial drug usage in calves on commercial beef and dairy farms in Ireland – implications for antimicrobial resistance
+    url: https://accedacris.ulpgc.es/handle/10553/124200
+- año: 2018
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Use of clinic refractometer at farm, as a tool to estimate the IgG content in goat colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/73541
+- año: 2017
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: 'Apreciación visual de la carne de cabrito por parte de los consumidores e intención de compra: efecto del sistema de lactancia y tiempo de exposición al oxígeno'
+    url: https://accedacris.ulpgc.es/handle/10553/107249
+- año: 2017
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  ponencia_invitada: Update on lactation biology and milking strategies of small ruminants
+  comunicaciones:
+  - titulo: Update on lactation biology and milking strategies of small ruminants
+    url: https://accedacris.ulpgc.es/handle/10553/160281
+- año: 2016
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto del sistema de lactancia sobre las características de la canal de cabritos de 10 razas españolas
+    url: https://accedacris.ulpgc.es/handle/10553/160365
+- año: 2016
+  nombre: 12th International Conference on Goats (ICG)
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Comparison of leptin and adiponectin concentrations in goat colostrum and mature milk: Preliminary results'
+    url: https://accedacris.ulpgc.es/handle/10553/123504
+  - titulo: Effects of micro seaweed addition to milk replacer on the immune system of goat kids and lambs
+    url: https://accedacris.ulpgc.es/handle/10553/123501
+  - titulo: Pasteurization and skimming effects on colostrum antimicrobial activity during refrigeration
+    url: https://accedacris.ulpgc.es/handle/10553/123503
+  - titulo: Serotonin receptors description in goat mammary gland
+    url: https://accedacris.ulpgc.es/handle/10553/123502
+- año: 2015
+  nombre: Jornadas sobre Producción Animal (AIDA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la raza y el sistema de lactancia sobre el color de la carne de cabritos de 5 razas españolas
+    url: https://accedacris.ulpgc.es/handle/10553/160464
+  - titulo: Efecto de la raza y el sistema de lactancia sobre la calidad de la canal de cabritos de 5 razas españolas
+    url: https://accedacris.ulpgc.es/handle/10553/160454
+- año: 2015
+  nombre: Congreso Nacional de Ciencia y Tecnología de los Alimentos (CyTA-CESIA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la raza y el sistema de lactancia sobre el pH y la textura de la carne de cabritos de 5 razas españolas.
+    url: https://accedacris.ulpgc.es/handle/10553/160467
+- año: 2014
+  nombre: VI Congreso Sociedade Portuguesa de Ciências Veterinárias (SPCV)
+  ambito: internacional
+  comunicaciones:
+  - titulo: An assessment of selected biochemical and endocrine parameters of Majorera and Palmera goats from the Canary Islands subjected to weight loss
+    url: https://accedacris.ulpgc.es/handle/10553/123769
+  - titulo: Mitochondrial proteome changes in Palmera and Majorera goat (Capra hircus) breeds under food restriction – a useful approach to understand the mechanisms underlying the adaptation to weight
+      loss, lactation and milk production in goats
+    url: https://accedacris.ulpgc.es/handle/10553/123796
+- año: 2014
+  nombre: Farm Animal Proteomics (COST Action FA1002)
+  ambito: internacional
+  comunicaciones:
+  - titulo: A proteomics study on colostrum and milk proteins of the two major ruminant dairy breeds from the Canary Island son a bovine comparison perspective.
+    url: https://accedacris.ulpgc.es/handle/10553/123797
+  - titulo: Colostrum protein uptake in neonatal lambs examined by descriptive LC-MS/MS
+    url: https://accedacris.ulpgc.es/handle/10553/123779
+  - titulo: First characterization of the goat mammary gland proteome secretory tissue using shotgun proteomics
+    url: https://accedacris.ulpgc.es/handle/10553/123822
+  - titulo: Proteomics of the mitochondrial proteome in dairy goats (Capra hircus).
+    url: https://accedacris.ulpgc.es/handle/10553/123821
+- año: 2014
+  nombre: 'DairyCare Conference: Health and Welfare of Dairy Animals'
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of body weight loss in biochemical and endocrine blood metabolites of Majorera and Palmera goat breeds from the Canary Islands
+    url: https://accedacris.ulpgc.es/handle/10553/123770
+  - titulo: 'First characterization of the goat mammary gland mitochondrial proteome: A gel based approach on the study of tolerance to weight loss in two breeds from the Canary Islands'
+    url: https://accedacris.ulpgc.es/handle/10553/123778
+- año: 2014
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto del sistema de lactancia sobre la calidad de la canal y de la carne de la cabra de Guadarrama
+    url: https://accedacris.ulpgc.es/handle/10553/107250
+- año: 2013
+  nombre: X Expo Nacional de la Cabra, el Queso y la Cajeta
+  ambito: internacional
+  ponencia_invitada:
+  - Alternativas en lactancia artificial; uso de leche de vaca en polvo
+  - Características del calostro y la leche de cabra desde el parto hasta la lactación temprana
+  - Con una gota de sangre basta ¿A quién pican los mosquitos?
+  - El doble ordeño en las cabras canarias
+  - Encalostrado de los cabritos. ¿Por qué es tan importante?
+  comunicaciones:
+  - titulo: Alternativas en lactancia artificial; uso de leche de vaca en polvo
+    url: https://accedacris.ulpgc.es/handle/10553/123709
+  - titulo: Características del calostro y la leche de cabra desde el parto hasta la lactación temprana
+    url: https://accedacris.ulpgc.es/handle/10553/123671
+  - titulo: Con una gota de sangre basta ¿A quién pican los mosquitos?
+    url: https://accedacris.ulpgc.es/handle/10553/123742
+  - titulo: El doble ordeño en las cabras canarias
+    url: https://accedacris.ulpgc.es/handle/10553/123717
+  - titulo: Encalostrado de los cabritos. ¿Por qué es tan importante?
+    url: https://accedacris.ulpgc.es/handle/10553/123743
+- año: 2013
+  nombre: IGA Regional Conference
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of breed, parity, and milking interval on concentration of lactose in blood plasma
+    url: https://accedacris.ulpgc.es/handle/10553/123670
+- año: 2013
+  nombre: Farm Animal Proteomics (COST Action FA1002)
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'The absorption of colostral proteins in newborn lambs: an iTRAQ proteomics study'
+    url: https://accedacris.ulpgc.es/handle/10553/123863
+- año: 2013
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de 3 frecuencias de ordeño sobre la producción y calidad de la leche en cabras majoreras
+    url: https://accedacris.ulpgc.es/handle/10553/107252
+  - titulo: Nuevas perspectivas en la lactancia artificial de cabritos y su repercusión en la calidad de la canal y de la carne
+    url: https://accedacris.ulpgc.es/handle/10553/107251
+- año: 2013
+  nombre: British Society of Animal Science (BSAS) Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Changes in newborn lamb proteomic profile after colostrum ingestion: an iTRAQ proteomics study'
+    url: https://accedacris.ulpgc.es/handle/10553/123861
+- año: 2013
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Heating curd grains during cheese-making could affect the appearance of fat and the phospholipids content in cheese
+    url: https://accedacris.ulpgc.es/handle/10553/160280
+  - titulo: Production of reduced-fat Majorero cheese using supercritical CO2
+    url: https://accedacris.ulpgc.es/handle/10553/159686
+- año: 2013
+  nombre: 25º Reunión de la Sociedad Española de Anatomía Patológica Veterinaria (SEAPV 2013)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Cambios histopatológicos en los pezones de cabras con comportamiento de auto-mamado (self-suckling)
+    url: https://accedacris.ulpgc.es/handle/10553/123659
+- año: 2012
+  nombre: Farm Animal Proteomics (COST Action FA1002)
+  ambito: internacional
+  comunicaciones:
+  - titulo: The effect of colostrum intake on blood plasma proteomic profiles of newborn lambs
+    url: https://accedacris.ulpgc.es/handle/10553/123800
+- año: 2012
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Formic acid inactivation of caprine arthritis encephalitis virus in colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/123865
+  - titulo: 'The effect of colostrum intake on lambs: plasma proteomic profile and immunoglobulin concentration'
+    url: https://accedacris.ulpgc.es/handle/10553/123771
+  - titulo: 'The goat mammary gland parenchyma: breed and milking frequency influence.'
+    url: https://accedacris.ulpgc.es/handle/10553/123823
+- año: 2012
+  nombre: 11th International Conference on Goats (ICG)
+  ambito: internacional
+  ponencia_invitada: Immunity in young goats
+  comunicaciones:
+  - titulo: Blood immunoglobulin concentration (IgG and IgM), Chitotriosidase activity and complement activity of kids and lambs raised with milk replacer and powered cow milk
+    url: https://accedacris.ulpgc.es/handle/10553/123220
+  - titulo: Comparative study between two systems of milk partitioning in three dairy goat breeds at two milking frequencies
+    url: https://accedacris.ulpgc.es/handle/10553/123298
+  - titulo: Effect of milking interval on concentrations of sodium and potassium in blood plasma and milk
+    url: https://accedacris.ulpgc.es/handle/10553/123373
+  - titulo: Effects of Micro-seaweed DHA supplementation on goat kids immune status
+    url: https://accedacris.ulpgc.es/handle/10553/123374
+  - titulo: Effects of micro-seaweed DHA supplementation on growth, carcass and meat qualities of Goat Kids
+    url: https://accedacris.ulpgc.es/handle/10553/123292
+  - titulo: Effects of oxytocin administration using at different doses on milk partitioning
+    url: https://accedacris.ulpgc.es/handle/10553/123275
+  - titulo: Effects of oxytocin-treatment (endogenous and exogenous) on dairy production
+    url: https://accedacris.ulpgc.es/handle/10553/123296
+  - titulo: Evolution of milk and blood immune parameters in goats and sheep during late pregnancy, partum and preweaning lactation period
+    url: https://accedacris.ulpgc.es/handle/10553/123227
+  - titulo: Formic acid inactivation of Caprine Arthritis Encephalitis virus in colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/123294
+  - titulo: 'Goat cheese whey: Immunoglobulins quality and Chitotriosidase activity during 90 days after partum'
+    url: https://accedacris.ulpgc.es/handle/10553/123291
+  - titulo: 'Histological mammary gland evaluation: comparison of three methods'
+    url: https://accedacris.ulpgc.es/handle/10553/123225
+  - titulo: Histological study of the goat teat
+    url: https://accedacris.ulpgc.es/handle/10553/123300
+  - titulo: 'Host-feeding pattern of biting midges Culicoides and mosquitoes in Canary Islands, Spain: potential implications for disease transmission'
+    url: https://accedacris.ulpgc.es/handle/10553/123302
+  - titulo: Immunity in young goats
+    url: https://accedacris.ulpgc.es/handle/10553/123259
+  - titulo: Immunological characteristics of colostrum and goat milk from partum to early lactation
+    url: https://accedacris.ulpgc.es/handle/10553/123299
+  - titulo: Meat quality of goat kids fed whole cow's milk and an exogenous source of DHA
+    url: https://accedacris.ulpgc.es/handle/10553/123293
+  - titulo: Morphological comparison between two south Italian goat breeds and two Canary Islands goat breeds
+    url: https://accedacris.ulpgc.es/handle/10553/123295
+  - titulo: 'Self-suckling on goats: teat histological changes'
+    url: https://accedacris.ulpgc.es/handle/10553/123301
+  - titulo: Somatic cells effect on low-fat goat cheese lipolysis
+    url: https://accedacris.ulpgc.es/handle/10553/123346
+  - titulo: 'Somatic cells: a potential tool to accelerate the low-fat goat cheese proteolysis'
+    url: https://accedacris.ulpgc.es/handle/10553/123344
+  - titulo: The Complement System of the Goat
+    url: https://accedacris.ulpgc.es/handle/10553/123224
+  - titulo: The effect of diet and DHA addition on the sensory quality of goat kid meat
+    url: https://accedacris.ulpgc.es/handle/10553/123372
+  - titulo: The effect of glycerol and Propylene Glycol addition in the pasteurization of colostrum on goat kids immune passive transfer
+    url: https://accedacris.ulpgc.es/handle/10553/123235
+- año: 2011
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Calidad sensorial de la carne de dos razas ovinas locales canarias
+    url: https://accedacris.ulpgc.es/handle/10553/107390
+  - titulo: Efecto de la frecuencia de ordeño y genotipo en la producción y fraccionamiento de leche
+    url: https://accedacris.ulpgc.es/handle/10553/107392
+  - titulo: Efectos del peso de la canal en la composición en ácidos grasos de cabritos de raza murciano-granadina
+    url: https://accedacris.ulpgc.es/handle/10553/107393
+  - titulo: Evolución del pH y del color de la carne y de la grasa en dos razas ovinas autóctonas
+    url: https://accedacris.ulpgc.es/handle/10553/107391
+- año: 2011
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effects of immunomodulatory substances added to milk replacer on White blood cells during weaning
+    url: https://accedacris.ulpgc.es/handle/10553/123534
+  - titulo: Feeding management affect the occurrence of self suckling in dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/123580
+  - titulo: Immnune status of goats kids fed cow's milk with an exogenous source of DHA
+    url: https://accedacris.ulpgc.es/handle/10553/123552
+  - titulo: Lamb immune status (Blood IgG, IgM and chitotriosidase activity) during weaning, preliminary results
+    url: https://accedacris.ulpgc.es/handle/10553/123582
+  - titulo: White blood cells populations in goat kids and lambs during the first four days of life, with special reference to CD4 and CD8
+    url: https://accedacris.ulpgc.es/handle/10553/123583
+- año: 2010
+  nombre: XIII Congreso Nacional y X Iberoamericano de Etología
+  ambito: nacional
+  comunicaciones:
+  - titulo: '"Self-Suckling", etoanomalía en cabras de granja: Descripción y consecuencias'
+    url: https://accedacris.ulpgc.es/handle/10553/124304
+- año: 2010
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la raza y el peso de sacrificio en la calidad de la carne en razas de ovino de pelo y ovino de lana de las Islas Canarias
+    url: https://accedacris.ulpgc.es/handle/10553/107394
+- año: 2010
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  ponencia_invitada: 'Placental-Udder axis: role on colostrum production and lactation development'
+  comunicaciones:
+  - titulo: 'Placental-Udder axis: role on colostrum production and lactation development'
+    url: https://accedacris.ulpgc.es/handle/10553/123586
+- año: 2010
+  nombre: 10th International Conference on Goats (ICG)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Chemical composition, density, pH and protein profile of goat milk and goat cheese whey elaborated with 3 different fat contents
+    url: https://accedacris.ulpgc.es/handle/10553/123473
+  - titulo: 'Comparative morphologic characterization of the tissular components of the mammary gland in Majorera, Palmera and Tinerfeña dairy goats: preliminary results'
+    url: https://accedacris.ulpgc.es/handle/10553/123482
+  - titulo: Correlation between protein profile and chemical composition, pH and texture parameters in cheese elaborated with three fat contents milk ripened at 28 days
+    url: https://accedacris.ulpgc.es/handle/10553/123472
+  - titulo: Effect of different treatments on colostrum antimicrobial activity
+    url: https://accedacris.ulpgc.es/handle/10553/123505
+  - titulo: Effect of milking frequency and genotype on milk partitioning and milk quality
+    url: https://accedacris.ulpgc.es/handle/10553/123486
+  - titulo: Effect of milking frequency and genotype on udder morphology and milk quality
+    url: https://accedacris.ulpgc.es/handle/10553/123487
+  - titulo: Effect of milking frequency on milk immunoglobulin concentration (IgG, IgM and IgA) and chitotriosidase activity in Majorera goats
+    url: https://accedacris.ulpgc.es/handle/10553/123541
+  - titulo: Effects of Sodium Selenite addition to goat colostrum on IgG immune passive transfer. Preliminary results
+    url: https://accedacris.ulpgc.es/handle/10553/123480
+  - titulo: Effects of milking frequency on goat immune status
+    url: https://accedacris.ulpgc.es/handle/10553/123481
+  - titulo: Effects of selfsuckling behavior on immune milk status, milk quality and milk technological parameters
+    url: https://accedacris.ulpgc.es/handle/10553/123478
+  - titulo: Evolution of immune colostrum components during the first 10 hours after partum
+    url: https://accedacris.ulpgc.es/handle/10553/123475
+  - titulo: Gross chemical composition and texture profile analysis of full-fat, reduced-fat and low-fat goat cheese elaborated with raw milk using traditional procedures in Canary Islands (Spain)
+    url: https://accedacris.ulpgc.es/handle/10553/123471
+  - titulo: Influence of seaweed addition in the dairy goats diet on milk chemical composition
+    url: https://accedacris.ulpgc.es/handle/10553/123476
+  - titulo: 'Morphological measurements as a tool to support molecular genetic analyses: a field study'
+    url: https://accedacris.ulpgc.es/handle/10553/123474
+  - titulo: Preliminary effects of microseaweed addition in the diet on goat immune status.
+    url: https://accedacris.ulpgc.es/handle/10553/123485
+  - titulo: Preliminary results of growth and carcass quality of goat kids fed whole cow's milk and an exogenous source of DHA.
+    url: https://accedacris.ulpgc.es/handle/10553/123484
+  - titulo: Protein profile is affected by milking frequency in dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/123412
+  - titulo: 'Self-suckling activity in goats: a behavioral approach'
+    url: https://accedacris.ulpgc.es/handle/10553/123483
+  - titulo: The effects of diet and addition of Conjugated Linoleic Acid (CLA) on goat kid complement system activity.
+    url: https://accedacris.ulpgc.es/handle/10553/123431
+  - titulo: The use of Glycerol and Propylene glycol as additives during pasteurization reduce the microbial population in colostrum goats
+    url: https://accedacris.ulpgc.es/handle/10553/123479
+- año: 2009
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Efecto del sistema de explotación en las características de la carne en cabritos de raza murcinao-granadina
+    url: https://accedacris.ulpgc.es/handle/10553/123866
+  - titulo: Influencia del sistema de explotación en la composición de la carne en cabritos de raza murciano-granadina
+    url: https://accedacris.ulpgc.es/handle/10553/123867
+- año: 2009
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Calidad de la canal en corderos ligeros (peso vivo sacrificio 10 kg.) de raza palmera y de origen comercial. Resultados preliminares
+    url: https://accedacris.ulpgc.es/handle/10553/56863
+  - titulo: Efecto del origen (artesanal vs industrial) en la composición del lactosuero caprino
+    url: https://accedacris.ulpgc.es/handle/10553/107396
+  - titulo: Influencia de la raza y el sexo en la calidad de la canal de los corderos lechales en dos razas canarias
+    url: https://accedacris.ulpgc.es/handle/10553/107395
+- año: 2009
+  nombre: Annual Meeting of the European Federation of Animal Science (EAAP)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Chitotriosidase activity in goat kids, diet effects
+    url: https://accedacris.ulpgc.es/handle/10553/123576
+  - titulo: Effect of an immunostimulant administration on goat kid immune system
+    url: https://accedacris.ulpgc.es/handle/10553/123554
+  - titulo: Goat milk technological parameters evolution through transition from colostrum to milk
+    url: https://accedacris.ulpgc.es/handle/10553/123557
+- año: 2009
+  nombre: 13th Seminar of the FAO-CIHEAM sub-network on sheep and goat nutrition. León, España
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of selenium or conjugated linoleic acid addition to milk replacer on plasma chitotriosidase activity in goat kid
+    url: https://accedacris.ulpgc.es/handle/10553/123507
+- año: 2008
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: 'Alternativas para los quesos de cabra: efecto del desnatado en la calidad de los quesos'
+    url: https://accedacris.ulpgc.es/handle/10553/123889
+  - titulo: Análisis multivariado preliminar de los efectos de los sistemas de explotación sobre la calidad de la canal de cabritos murciano-granadinos
+    url: https://accedacris.ulpgc.es/handle/10553/124258
+- año: 2008
+  nombre: International conference on small ruminant production and health in arid and semi-arid regions. Sultan Qaboos University, Muscat, Oman
+  ambito: internacional
+  ponencia_invitada: New advances in the knowledge of immune passive transfer in goat kids
+  comunicaciones:
+  - titulo: New advances in the knowledge of immune passive transfer in goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/124230
+- año: 2008
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto del sexo sobre la calidad de la canal y la carne de cabritos lechales de raza blanca andaluza en sistema de explotación convencional
+    url: https://accedacris.ulpgc.es/handle/10553/107204
+- año: 2008
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Chitotriosidase activity in goat blood and colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/47886
+- año: 2008
+  nombre: 9th International Conference on Goats (ICG)
+  ambito: internacional
+  comunicaciones:
+  - titulo: An experimental approach to the standardized weight and daily gain of the Blanca Andaluza kids
+    url: https://accedacris.ulpgc.es/handle/10553/123382
+  - titulo: Apoptosis is related to immune passive transfer in newborn ruminant
+    url: https://accedacris.ulpgc.es/handle/10553/123422
+  - titulo: Chitotriosidase activity in goat and kids blood and colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/123407
+  - titulo: Effect of management system on carcass yield and conformation in Blanca Andaluza goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/123377
+  - titulo: Effect of management system on the regional composition and offal distribution in Blanca Andaluza goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/123375
+  - titulo: Effect of the management system on the yield and conformation in the carcass of goat Payoya kids
+    url: https://accedacris.ulpgc.es/handle/10553/123385
+  - titulo: Effect of the production system on the regional composition and offal distribution of Payoya goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/123384
+  - titulo: Effects of different modified atmosphere packages on oxidation and myofibril fragment index on goat kid meat
+    url: https://accedacris.ulpgc.es/handle/10553/123376
+  - titulo: Effects of storage temperature on DCC (DeLaval direct cell counter) somatic cell count in goat milk.
+    url: https://accedacris.ulpgc.es/handle/10553/123379
+  - titulo: Fatty composition of the Serrana Andaluza kid carcass
+    url: https://accedacris.ulpgc.es/handle/10553/123386
+  - titulo: IgG colostrum concentration effects on blood serum kids IgG and IgG absorption efficiency
+    url: https://accedacris.ulpgc.es/handle/10553/123419
+  - titulo: Immunoglobulin G concentration in colostrum and prolactin plasma levels in response to induced parturition in goats
+    url: https://accedacris.ulpgc.es/handle/10553/123408
+  - titulo: Milking frequency and production level effects on milk partitioning in Tinerfeña dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/123387
+  - titulo: Relationship between milk CIE (L*a*b*) colour and somatic cell count in goats
+    url: https://accedacris.ulpgc.es/handle/10553/123381
+  - titulo: Serrana Andaluza kid carcass produced in extensive and intensive systems
+    url: https://accedacris.ulpgc.es/handle/10553/123380
+  - titulo: The Effect of milking frequency on milk production and milk secretion in Tinerfeña goats
+    url: https://accedacris.ulpgc.es/handle/10553/123383
+  - titulo: The Effects of Diet (goat milk vs. milk replacer) and age on serum complement system activity in goat kids
+    url: https://accedacris.ulpgc.es/handle/10553/123425
+  - titulo: The effects of litter size and time allowed for suckling on their dams on goat kids passive immune status
+    url: https://accedacris.ulpgc.es/handle/10553/123416
+  - titulo: The effects of modified atmosphere packaging rich in oxygen on goat kid meat quality
+    url: https://accedacris.ulpgc.es/handle/10553/123378
+- año: 2007
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Chitotriosidase activity in blood and colostrum at peripartum period in goats
+    url: https://accedacris.ulpgc.es/handle/10553/106847
+  - titulo: Chitotriosidase activity in blood and colostrum at periparturn period in goats
+    url: https://accedacris.ulpgc.es/handle/10553/52852
+- año: 2007
+  nombre: Congreso Nacional de Ciencia y Tecnología de los Alimentos (CyTA-CESIA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la conservación en atmósfera modificada sobre la calidad de carne de cabrito, y color instrumental
+    url: https://accedacris.ulpgc.es/handle/10553/124268
+  - titulo: Efecto de la conservación en atmósfera modificada sobre la calidad de carne de cabrito, y pH, Capacidad de retención de agua y pérdidas de peso
+    url: https://accedacris.ulpgc.es/handle/10553/124303
+  - titulo: Efecto de la conservación en atmósferea modificada sobre la calidad de carne de cabrito, y olor y color sensorial
+    url: https://accedacris.ulpgc.es/handle/10553/124231
+- año: 2006
+  nombre: International Symposium on Goat Farming in Central and Eastern European Countries
+  ambito: internacional
+  comunicaciones:
+  - titulo: Evaluation of three different premilking teat preparations on majorera goats
+    url: https://accedacris.ulpgc.es/handle/10553/123508
+  - titulo: The effect of dietary congugated linoleic acid (CLA) on complement system activity in goat kids from partum to 60 days of live
+    url: https://accedacris.ulpgc.es/handle/10553/123506
+- año: 2006
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto del uso de suero de calostro y de la adicción de lactorreemplazante al suero de calostro sobre la transferencia de inmunidad pasiva en cabritos de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/107207
+  - titulo: Efectos de la adición de inhibidor de la tripsina al calostro sobre la concentración de inmunoglobulinas en cabritos
+    url: https://accedacris.ulpgc.es/handle/10553/107205
+  - titulo: 'Empleo del SDS (sodium dodecyl sulfate) como agente higienizante del calostro caprino: estudios preliminares'
+    url: https://accedacris.ulpgc.es/handle/10553/107206
+- año: 2006
+  nombre: 7th Annual Drexel University Research
+  ambito: internacional
+  comunicaciones:
+  - titulo: In vivo model to test the use of sodium dodecyl sulfate (SDS) as microbicide in milk for prevention of mother to child transmission of human immunodeficiency virus (HIV-1).
+    url: https://accedacris.ulpgc.es/handle/10553/123509
+- año: 2005
+  nombre: Simposio Iberoamericano sobre Conservación y Utilización de Recursos Zoogenéticos (CONBIAND)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Influencia de la dieta y el tipo de coagulante en la elaboración y composición química del queso utilizando leche de cabra palmera
+    url: https://accedacris.ulpgc.es/handle/10553/124316
+  - titulo: Perfil sensorial de la carne de cabritos de la raza blanca serrana andaluza
+    url: https://accedacris.ulpgc.es/handle/10553/124313
+  - titulo: Resultados comparativos de crecimiento de cabritos de las razas murciano-granadina y blanca andaluza, en la lactancia natural. Efectos de la raza, del sexo y del sistema de producción
+    url: https://accedacris.ulpgc.es/handle/10553/124345
+  - titulo: Utilización de diferentes materiales para ahumar como elemento diferenciador de los quesos artesanos
+    url: https://accedacris.ulpgc.es/handle/10553/124312
+- año: 2005
+  nombre: Jornadas sobre Producción Animal (AIDA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efectos de la aplicación temprana de bolos de identificación elctrónica en el crecimiento y la ingestión de cabritos lactantes
+    url: https://accedacris.ulpgc.es/handle/10553/123799
+- año: 2005
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Calidad físico-química de los quesos en función del tipo de cuajo y la dieta suministrada al ganado caprino
+    url: https://accedacris.ulpgc.es/handle/10553/110897
+  - titulo: Características sensoriales de los quesos herreños ahumados
+    url: https://accedacris.ulpgc.es/handle/10553/110867
+  - titulo: Efecto de la cantidad de IgG del calostro sobre la obtención de inmunidad pasiva de los cabritos de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/122451
+  - titulo: Efecto de la cantidad del IgG del calostro sobre la obtención de inmunidad pasiva de los cabritos de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/110859
+  - titulo: Efecto de la inclusión de ácido linoleico conjugado en la dieta de cabritos lactantes sobre los níveles séricos de óxido nítrico
+    url: https://accedacris.ulpgc.es/handle/10553/110863
+  - titulo: Efecto de la liofilizacion del calostro sobre la transferencia de inmunidad pasiva en cabritos de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/110862
+  - titulo: Efecto del material de ahumado en el perfil de textura instrumental de los quesos artesanales canarios
+    url: https://accedacris.ulpgc.es/handle/10553/122509
+  - titulo: Efecto del material de ahumado en el perfil de textura instrumental de los quesos artesanales de Canarias
+    url: https://accedacris.ulpgc.es/handle/10553/110899
+  - titulo: Evaluación de tres métodos para la estimación del tamaño testicular en machos jóvenes de las razas caprinas majorera, tinerfeña y palmera
+    url: https://accedacris.ulpgc.es/handle/10553/107208
+  - titulo: Influencia del número de tomas y tiempo de encalostrado sobre los níveles de inmunidad pasivaa adquiridos por los cabritos de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/110868
+  - titulo: Influencia del peso al destete en el volúmen testicular y comportamiento sexual de machos cabríos jóvenes de las razas majorera, tinerfeña y palmera dentro de un esquema de selección
+    url: https://accedacris.ulpgc.es/handle/10553/110864
+- año: 2005
+  nombre: Congreso Nacional de Ciencia y Tecnología de los Alimentos (CyTA-CESIA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Influencia del salado en salmuera en la textura del queso de flor de Guía (Islas Canarias)
+    url: https://accedacris.ulpgc.es/handle/10553/159542
+- año: 2004
+  nombre: I Jornadas Técnicas sobre Reproducción Caprina
+  ambito: nacional
+  ponencia_invitada: El manejo del Calostro y del Recién Nacido
+  comunicaciones:
+  - titulo: El manejo del Calostro y del Recién Nacido
+    url: https://accedacris.ulpgc.es/handle/10553/123857
+- año: 2004
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Análisis del perfil de textura instrumental en quesos de cabra palmera en relación al tipo de dieta suministrada
+    url: https://accedacris.ulpgc.es/handle/10553/110903
+  - titulo: Efecto de la identificación electrónica con bolos ruminales sobre el crecimiento, la ingesta y el índice de conversión en cabritos ligeros
+    url: https://accedacris.ulpgc.es/handle/10553/110900
+  - titulo: Efecto de la inclusión en la dieta de ácido linoleico conjugado (CLA) sobre la IgG del suero y calostro de cabras de raza majorera
+    url: https://accedacris.ulpgc.es/handle/10553/110901
+  - titulo: Efecto racial en el comportamiento sexual durante el entrenamiento para la recogida de semen de machos cabríos jóvenes en condiciones de agrupamiento
+    url: https://accedacris.ulpgc.es/handle/10553/106934
+  - titulo: Eficacia de monta, tiempo de reacción, volumen de eyaculado y concentración espermática en machos de razas majorera, tinerfeña y palmera desde los 15 a los 24 meses de edad
+    url: https://accedacris.ulpgc.es/handle/10553/106936
+  - titulo: Estudio del color superficial de quesos tradicionales canarios en función del material de ahumado
+    url: https://accedacris.ulpgc.es/handle/10553/110902
+  - titulo: Influencia de la suplementación con ácido linoleico conjugado y de la elevación del peso al sacrificio sobre la calidad sensorial de la carne de cabritos criados mediante un lactorreemplazante
+    url: https://accedacris.ulpgc.es/handle/10553/106935
+- año: 2004
+  nombre: 11èmes Rencontres autour des Recherches sur les Ruminants
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effet de la race des jeunes boucs sur l’apprentissage à la collecte du sperme au vagin artificiel
+    url: https://accedacris.ulpgc.es/handle/10553/160279
+- año: 2003
+  nombre: Jornadas Técnicas CaprAA (FEAGA 2003)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto sobre el crecimiento de la inclusión de CLA-60 en la dieta de cabritos alimentados con un Lactorreemplazante
+    url: https://accedacris.ulpgc.es/handle/10553/123825
+- año: 2003
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Diferencias entre músculos en la calidad de la carne de cabrito
+    url: https://accedacris.ulpgc.es/handle/10553/110904
+- año: 2002
+  nombre: Options méditerranéennes, 61 p.27-32
+  ambito: internacional
+  comunicaciones:
+  - titulo: Evolution des exploitations ovines et caprines en Mediterranée Durant les dix dernières années
+    url: https://accedacris.ulpgc.es/handle/10553/124344
+- año: 2002
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la inclusión en la dieta de CLA-60 y del peso al sacrificio sobre la composición tisular de la canal, pH y color muscular de cabritos de la Agrupación Caprina Canaria criados mediante
+      lactancia artificial
+    url: https://accedacris.ulpgc.es/handle/10553/110766
+  - titulo: Efecto de la inclusión en la dieta de cla-60 y del peso al sacrificio sobre el rendimiento canal y quinto cuarto de cabritos de la agrupación caprina canaria criados mediante lactancia artificial
+    url: https://accedacris.ulpgc.es/handle/10553/122804
+  - titulo: Efecto de la inclusión en la dieta de la CLA-60 y del peso al sacrificio sobre el rendimiento canal y quinto cuarto de cabritos de la Agrupación Caprina Canaria criados mediante lactancia artificial
+    url: https://accedacris.ulpgc.es/handle/10553/110742
+  - titulo: Efecto del engorde con dos tipos de raciones (convencional vs ecológica) de corderos (24kg.) de la raza ovino canario de pelo sobre el rendimiento canal y quinto cuarto
+    url: https://accedacris.ulpgc.es/handle/10553/110752
+  - titulo: Efecto del engorde con dos tipos de raciones (convencional vs ecológica) de corderos (24kg.) de la raza ovino canario de pelo sobre la composición regional y tisular de la canal y el pH y color
+      muscular
+    url: https://accedacris.ulpgc.es/handle/10553/110760
+  - titulo: 'Introducción de caprinos en las islas Canarias y América: una visión desde punto de vista etnológico e histórico'
+    url: https://accedacris.ulpgc.es/handle/10553/110757
+  - titulo: Lactancia artificial en cabritos para elevado número de animales
+    url: https://accedacris.ulpgc.es/handle/10553/110750
+- año: 2002
+  nombre: 6th Conference of the European Society for Domestic Animal Reproduction, Parma, Italy, September 12-14,
+  ambito: internacional
+  comunicaciones:
+  - titulo: Embryo growth pattern by ultrasonography in canary goats
+    url: https://accedacris.ulpgc.es/handle/10553/123530
+- año: 2001
+  nombre: Jornadas sobre Producción Animal (AIDA)
+  ambito: nacional
+  comunicaciones:
+  - titulo: 'Calidad de la carne en cabritos de la Agrupacion Caprina Canaria: efecto de la lactancia artificial y el peso al sacrificio'
+    url: https://accedacris.ulpgc.es/handle/10553/159540
+  - titulo: Estudio de la concentración de lgg en el calostro de cabras de la Agrupacion Caprina Canaria (ACC)
+    url: https://accedacris.ulpgc.es/handle/10553/159531
+- año: 2001
+  nombre: International Conference Aquaculture Europe 2001 (Trondheim, Noruega)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of starvation before slaughtering to keep freshness attributes in gilthead sea bream (Sparus aurata)
+    url: https://accedacris.ulpgc.es/handle/10553/123527
+- año: 2001
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Conservación y descongelado0 del calostro caprino
+    url: https://accedacris.ulpgc.es/handle/10553/123644
+- año: 2001
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Dietary Conjugated Linoleic Acid and IGF-I Transgene Effects on Pork Quality.
+    url: https://accedacris.ulpgc.es/handle/10553/123529
+  - titulo: 'Goat kids meat quality: artificial rearing and weight at slaughter effects.'
+    url: https://accedacris.ulpgc.es/handle/10553/123528
+- año: 2000
+  nombre: International conference AQUA
+  ambito: internacional
+  comunicaciones:
+  - titulo: A new slaughtering method in fish farms to improve freshness
+    url: https://accedacris.ulpgc.es/handle/10553/123492
+- año: 2000
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effect of Live weight at slaughter on goat kid meat quality
+    url: https://accedacris.ulpgc.es/handle/10553/123526
+- año: 2000
+  nombre: 7th International Conference on Goats (ICG)
+  ambito: internacional
+  comunicaciones:
+  - titulo: Milk Production and lactation curves of canarian dairy goats under once daily or twice daily milking frecuencies
+    url: https://accedacris.ulpgc.es/handle/10553/123746
+  - titulo: Udder morphology and milk partitioning in canarian dairy goats. Changes as consecuences of different minking frecuencies
+    url: https://accedacris.ulpgc.es/handle/10553/123747
+- año: 2000
+  nombre: 10th International Symposium on Livestock Production and Climatic Uncertainty in the Mediterranean
+  ambito: internacional
+  comunicaciones:
+  - titulo: First studies into the effects of live weight slaughter in kids' meat colour
+    url: https://accedacris.ulpgc.es/handle/10553/52847
+  - titulo: The relationship between colour and chemical composition and IgG level in colostrum
+    url: https://accedacris.ulpgc.es/handle/10553/52848
+- año: 1999
+  nombre: VII Congreso Nacional de Acuicultura
+  ambito: nacional
+  comunicaciones:
+  - titulo: Posibilidades de mejora del método de sacrificio en Sparus aurata
+    url: https://accedacris.ulpgc.es/handle/10553/124324
+- año: 1999
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Efecto de la longitud de la gestación y tipo de parto en la calidad del calostro caprino
+    url: https://accedacris.ulpgc.es/handle/10553/110740
+  - titulo: Eficacia del uso de un calostro comercial frente a calostro natural en la lactancia artificial de cabritos
+    url: https://accedacris.ulpgc.es/handle/10553/110739
+- año: 1999
+  nombre: ADSA / ASAS Annual Meeting
+  ambito: internacional
+  comunicaciones:
+  - titulo: Effects of rearing system on meat quality in young kids
+    url: https://accedacris.ulpgc.es/handle/10553/123494
+- año: 1999
+  nombre: 6th International Symposium on the Milking of Small Ruminants
+  ambito: internacional
+  comunicaciones:
+  - titulo: Changes in udder morphology as a consequence of different milking frequency during first and second lactation in Canarian dairy goats
+    url: https://accedacris.ulpgc.es/handle/10553/52857
+- año: 1998
+  nombre: 'Symposium on Growth in Ruminants: basic aspects, theory and practice for the future'
+  ambito: internacional
+  comunicaciones:
+  - titulo: Identification of Skeletal muscle fibre types in the goat (Capra Hircus) by combined use of histochimical Myofibrillar ATPase and anti-myosin Heavy Chain Monoclonal Antibodies
+    url: https://accedacris.ulpgc.es/handle/10553/123493
+- año: 1998
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Aproximación al estudio de las características físicas de la carne de cabrito de la agrupación caprina canaria
+    url: https://accedacris.ulpgc.es/handle/10553/122783
+  - titulo: 'Calostro de la agrupación caprina canaria: Evolución de la composición química y características físicas'
+    url: https://accedacris.ulpgc.es/handle/10553/122784
+- año: 1997
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: 'Características cárnicas de cabritos de la Agrupación Caprina Canaria (ACC: variedad tinerfeña) criados con lactancia artificial'
+    url: https://accedacris.ulpgc.es/handle/10553/107068
+  - titulo: Características cárnicas de cabritos de la Agrupación Caprina Canaria (variedad tinerfeña) criados con lactancia tradicional (media leche)
+    url: https://accedacris.ulpgc.es/handle/10553/107069
+  - titulo: Utilización de yogur en la lactancia artificial de cabritos de la Agrupación Caprina Canaria (ACC)
+    url: https://accedacris.ulpgc.es/handle/10553/107070
+- año: 1996
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Estudio sobre la cinética de emisión de leche en cabras canarias sometidas a distinta rutina de ordeño
+    url: https://accedacris.ulpgc.es/handle/10553/107065
+- año: 1995
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Influencia de la frecuencia de ordeño en la producción lechera en cabras de la agrupación caprina canaria (ACC) en primera lactación
+    url: https://accedacris.ulpgc.es/handle/10553/107064
+  - titulo: Influencia de la frecuencia de ordeño en la producción lechera en cabras de la agrupación caprina canaria (ACC) en primera lactación
+    url: https://accedacris.ulpgc.es/handle/10553/107063
+- año: 1994
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Caracterización genética del ADN mitocondrial de la Agrupación Caprina Canaria (A.C.C.)
+    url: https://accedacris.ulpgc.es/handle/10553/107062
+- año: 1991
+  nombre: Congreso de la Sociedad Española de Ovinotecnia y Caprinotecnia (SEOC)
+  ambito: nacional
+  comunicaciones:
+  - titulo: Comparación de la velocidad de crecimiento de cabritos de la Agrupación Caprina Canaria (ACC) criados mediante lactancia natural, natural restringida y artificial
+    url: https://accedacris.ulpgc.es/handle/10553/107061
+  - titulo: Estudio de la aplicación de lactancia artificial en cabritos pertenecientes a la Agrupación Caprina Canaria (ACC)
+    url: https://accedacris.ulpgc.es/handle/10553/107060

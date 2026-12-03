@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block titulo %}{{ U.art_divul|t(lang) }} · {{ S.persona.nombre }}{% endblock %}
+{% block contenido %}
+<section class="band archivo">
+  <p><a href="index.html">← {{ U.volver|t(lang) }}</a></p>
+  <h1 class="sec">{{ U.art_divul|t(lang) }}</h1>
+  <p class="intro">{{ U.art_divul_intro|t(lang) }}</p>
+  <div class="filtros" role="group">
+    <label for="f-año">{{ U.filtro_año|t(lang) }}</label>
+    <select id="f-año">
+      <option value="">{{ U.todos|t(lang) }}</option>
+      {% for a in años_d %}<option>{{ a }}</option>{% endfor %}
+    </select>
+    <span class="f-eti" id="f-l-eti">{{ U.filtro_publico|t(lang) }}</span>
+    <div class="chips" role="group" aria-labelledby="f-l-eti">
+      <button type="button" data-l="" aria-pressed="true">{{ U.todos|t(lang) }}</button>
+      {% for k, v in U.publicos.items() %}<button type="button" data-l="{{ k }}" aria-pressed="false">{{ v|t(lang) }}</button>{% endfor %}
+    </div>
+    <p class="cuenta" aria-live="polite"><span id="n">{{ D|length }}</span> {{ U.mostrando|t(lang) }}</p>
+  </div>
+  {%- for a in años_d %}
+  <section class="grupo" data-y="{{ a }}">
+    <h2 class="año-g">{{ a }}</h2>
+    <ol class="art">
+    {%- for d in D if d.año == a %}
+      <li data-l="{{ d.publico }}"><div>
+        <h3>{{ enlace(d.url, d.titulo) }}</h3>
+        <p class="rev">{{ d.medio or '[Medio]' }} · {{ U.publicos[d.publico]|t(lang) }}</p>
+      </div></li>
+    {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</section>
+{% endblock %}
+{% block script %}<script src="{{ raiz }}js/archivo.js"></script>{% endblock %}

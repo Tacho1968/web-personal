@@ -1,0 +1,361 @@
+# ARTÍCULOS DE DIVULGACIÓN (escritos por ti para no especialistas)
+# Importados del repositorio accedaCRIS de la ULPGC el 3/12/2026.
+# Para AÑADIR uno: copia un bloque, pégalo arriba del todo y cambia los datos.
+#   año, titulo, medio, publico (general | sector), url (opcional)
+# La web los ordena por año: los tres más recientes salen solos en la portada.
+
+- año: 2026
+  titulo: Alternativas a la producción tradicional de la carne de cabrito en Canarias
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/172730
+- año: 2026
+  titulo: ¿Puede la saliva sustituir a un análisis de sangre en los cabritos recién nacidos?
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/271836
+- año: 2025
+  titulo: Ciencia de datos y ganadería, cuento o realidad
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/136820
+- año: 2025
+  titulo: 'Transferencia de inmunidad pasiva: una herramienta digital basada en el color del calostro'
+  medio: Tierras Caprino
+  publico: sector
+  url: https://www.interempresas.net/caprino/593025-Transferencia-de-inmunidad-pasiva-una-herramienta-digital-basada-en-el-color-del-calostro.html
+- año: 2025
+  titulo: La expresión facial como herramienta para monitorizar el bienestar de los baifos
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/141994
+- año: 2025
+  titulo: 'Estrategias de secado en cabras lecheras: ¿pueden la melatonina y la reducción de la frecuencia de ordeño marcar la diferencia?'
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/149394
+- año: 2024
+  titulo: El conflicto entre el bienestar animal y el derecho a la libertad religiosa en Europa
+  medio: The Conversation
+  publico: general
+  url: https://theconversation.com/el-conflicto-entre-el-bienestar-animal-y-el-derecho-a-la-libertad-religiosa-en-europa-223693
+- año: 2023
+  titulo: Maduración de la carne
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123892
+- año: 2023
+  titulo: 'Calidad del calostro: cómo medirla de forma rápida y sencilla'
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123894
+- año: 2023
+  titulo: Razas caprinas autóctonas en el norte de Italia, una situación crítica
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123622
+- año: 2023
+  titulo: El empleo de la termografía digital en el mundo de la veterinaria, posibles implicaciones en el bienestar animal del ganado caprino
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/127728
+- año: 2022
+  titulo: ¿Es siempre mejor la carne de granjas extensivas?
+  medio: The Conversation
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/114270
+- año: 2020
+  titulo: 'ARN: Adelantarse recomendable no es'
+  medio: Animales de Laboratorio
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107155
+- año: 2020
+  titulo: Bienestar animal, ¿mito o realidad?
+  medio: The Conversation
+  publico: general
+  url: https://theconversation.com/bienestar-animal-mito-o-realidad-133315
+- año: 2020
+  titulo: 'El papel de los camélidos en la producción animal: presente y futuro'
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123579
+- año: 2020
+  titulo: Características anatómicas de la especie caprina (III). Aparato genital femenino y Glándula mamaria
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123577
+- año: 2020
+  titulo: 'Camellos en Canarias: ganadería tradicional única en Europa'
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123556
+- año: 2019
+  titulo: Características anatómicas de la especie caprina (I). Tegumento
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123581
+- año: 2019
+  titulo: Antimicrobial drug use in calves – implications for antimicrobial resistance
+  medio: Veterinary Ireland Journal
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123896
+- año: 2019
+  titulo: 'Colostrum-period management: impact on goat kids’ body weight and immune system'
+  medio: Veterinary Ireland Journal
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123625
+- año: 2019
+  titulo: El encalostrado en corderos un factor determinante para obtener un máximo rendimiento en la edad adulta
+  medio: Consorcio Manchego
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107156
+- año: 2014
+  titulo: 'Una raza y un producto gatronómico diferente para la isla de La Palma: el ovino canario de pelo'
+  medio: Revista de Estudios Generales de la Isla de La Palma
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/56525
+- año: 2014
+  titulo: 'Cordero de raza palmera: una carne más cardiosaludable'
+  medio: Revista de Estudios Generales de la Isla de La Palma
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/56855
+- año: 2014
+  titulo: El papel de la oxitocina en las explotaciones lecheras caprinas
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123531
+- año: 2014
+  titulo: 'Carne de la raza vacuna palmera: un producto con futuro'
+  medio: Revista de Estudios Generales de la Isla de La Palma
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/58183
+- año: 2013
+  titulo: El Musulupo de Aspromonte. Posible empleo en el mercado canario como producto de artesanía quesera
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123533
+- año: 2012
+  titulo: El Cerdo Negro Siciliano como modelo para establecer un mercado competitivo de los productos derivados del Cerdo Negro Canario
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123495
+- año: 2012
+  titulo: ¿A quién pica el mosquito? Identificando los hospedadores animales de Culex theileri en las islas Canarias
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107253
+- año: 2011
+  titulo: ¿Avería en la sala de ordeño?
+  medio: Animales de Laboratorio
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107158
+- año: 2011
+  titulo: 'Etoanomalías en cabras lecheras: el comportamiento de auto-mamado o "self-suckling"'
+  medio: 'PR: Pequeños Rumiantes'
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56858
+- año: 2011
+  titulo: ¿Inactividad del sistema de complemento en un modelo caprino?
+  medio: Animales de Laboratorio
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107157
+- año: 2010
+  titulo: 'Nuevas técnicas en el encalostrado del ganado caprino: uso de calostro liofilizado'
+  medio: Vector Plus
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/6335
+- año: 2009
+  titulo: Estudio morfométrico del Lobo Herreño
+  medio: 'PR: Pequeños Rumiantes'
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56861
+- año: 2009
+  titulo: La calidad de la canal en cabritos de raza Murciano-Granadina
+  medio: Feagas
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/159543
+- año: 2008
+  titulo: La lactancia artificial en la crianza de cabritos
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123470
+- año: 2008
+  titulo: Calidad de la canal y de la carne en cabritos mediante lactancia artificial
+  medio: Agropalca
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123468
+- año: 2007
+  titulo: Evaluación de la canal de cabrito de raza "Blanca Serrana Andaluza"
+  medio: Feagas
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/159534
+- año: 2006
+  titulo: Efecto del uso de calostro liofilizado en ganado caprino
+  medio: Ganadería
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56864
+- año: 2005
+  titulo: Conservación y manejo del calostro caprino
+  medio: Albéitar
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56865
+- año: 2005
+  titulo: Identificación electrónica con bolo ruminal en ganado caprino lactante, joven y adulto
+  medio: 'PR: Pequeños Rumiantes'
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56866
+- año: 2005
+  titulo: Influencia genética del caprino canario en América
+  medio: Canarias Agraria y Pesquera
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123805
+- año: 2005
+  titulo: Muscle meat quality differences on kids
+  medio: Revista Canaria de las Ciencias Veterinarias
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/8162
+- año: 2005
+  titulo: 'Sistemas de explotación de pequeños rumiantes: Razas Autóctonas y exóticas'
+  medio: Canarias Agraria y Pesquera
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107159
+- año: 2003
+  titulo: Acido linoleico conjugado en la dieta de cabritos lactantes
+  medio: Albéitar
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56869
+- año: 2003
+  titulo: Manejo del encalostrado
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123469
+- año: 2003
+  titulo: Lactancia artificial en la recría de cabritas
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/160274
+- año: 2003
+  titulo: Lactancia artificial en cabritos para elevado número de animales
+  medio: Revista Canaria de las Ciencias Veterinarias
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/8143
+- año: 2003
+  titulo: Calidad de la carne de cabritos de la agrupación caprina canaria (ACC)
+  medio: Vector Plus
+  publico: general
+  url: https://accedacris.ulpgc.es/handle/10553/56528
+- año: 2003
+  titulo: 'Lactancia artificial de cabritos: crecimiento, calidad de la canal y de la carne'
+  medio: Nuestra Cabaña
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56800
+- año: 2003
+  titulo: Calidad de la canal y de carne en cabritos criados mediante lactancia artificial (y 2)
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107161
+- año: 2003
+  titulo: Calidad de la canal y de carne en cabritos criados mediante lactancia artificial ( y 1)
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107160
+- año: 2002
+  titulo: 'Calostro caprino: métodos de conservación'
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/107162
+- año: 2002
+  titulo: El cabrito y el calostro
+  medio: La Cabra
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/160166
+- año: 2002
+  titulo: L’Elevage caprin aux Iles Canaries
+  medio: Tintenna
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123876
+- año: 2001
+  titulo: Lactancia artificial de cabritos en Canarias
+  medio: Mundo Ganadero
+  publico: sector
+  url: https://www.mapa.gob.es/ministerio/pags/Biblioteca/Revistas/pdf_MG%2FMG_2001_135_48_53.pdf
+- año: 2001
+  titulo: Estudio de la lactancia artificial en la Agrupación Caprina Canaria
+  medio: 'PR: Pequeños Rumiantes'
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/56801
+- año: 2000
+  titulo: Using artificial rearing to improve profits
+  medio: The Goat Farmer
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123751
+- año: 1999
+  titulo: Crecimiento y desarrollo de cabritos de la agrupación canaria. Calidad de la canal y de la carne
+  medio: Ovis
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/165031
+- año: 1999
+  titulo: 'El ordeño de la Agrupación Caprina Canaria: características morfológicas y productivas de la ubre. Adaptación al ordeño mecánico'
+  medio: Ovis
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123718
+- año: 1999
+  titulo: Estudio de la dureza, pH y capacidad de retención de agua en la carne de cabritos de la Agrupación Caprina Canaria, sacrificados a los 6 y 10 Kg
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123672
+- año: 1999
+  titulo: Longitud de la gestación y tipo de parto, efecto sobre la calidad del calostro caprino
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123658
+- año: 1999
+  titulo: 'Lactancia Artificial de cabritos en Canarias: una alternativa rentable para los ganaderos'
+  medio: Canarias Agraria y Pesquera
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123871
+- año: 1998
+  titulo: Aproximación al estudio del calostro de la Agrupación Caprina Canaria
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123642
+- año: 1998
+  titulo: Composición química y características físicas del calostro caprino.
+  medio: Veterinaria Argentina
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123645
+- año: 1998
+  titulo: Rendimiento canal de cabritos de la Agrupación Caprina Canaria criados con tres métodos de lactancia
+  medio: Veterinaria Argentina
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123657
+- año: 1995
+  titulo: Estudios preliminares sobre la influencia de la frecuencia de ordeño en las fracciones de la leche
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123638
+- año: 1995
+  titulo: 'El Hierro: isla ovejera'
+  medio: Canarias Agraria y Pesquera
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123641
+- año: 1995
+  titulo: Estudios preliminares sobre la influencia del doble ordeño en la morfología de la ubre de las cabras tinerfeñas
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123639
+- año: 1992
+  titulo: Aproximación al estudio de la lactancia artificial en cabritos de la Agrupación Caprina Canaria
+  medio: O Médico Veterinário
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123413
+- año: 1992
+  titulo: Crecimiento de los Cabritos En la Agrupación Caprina Canaria (ACC) en los dos primeros meses de vida
+  medio: Terra Aridae
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123415
+- año: 1990
+  titulo: Estudio zoométrico del perro pastor garafiano
+  medio: Mundo Ganadero
+  publico: sector
+  url: https://accedacris.ulpgc.es/handle/10553/123626

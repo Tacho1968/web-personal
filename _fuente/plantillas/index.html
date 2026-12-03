@@ -1,0 +1,296 @@
+{% extends "base.html" %}
+{% block titulo %}{{ S.persona.nombre }} · {{ U.nav_lineas|t(lang) }}{% endblock %}
+{% block contenido %}
+{%- set pr = S.proyecto %}
+<section class="portada" aria-labelledby="nombre">
+  <div class="portada-foto" style="--foco:{{ S.portada.foco_escritorio }};--foco-m:{{ S.portada.foco_movil }}">
+    {{ foto(S.portada.imagen, S.portada.pie|t(lang), "100vw", carga="eager") }}
+  </div>
+  <div class="portada-txt">
+    <h1 id="nombre">{{ S.persona.nombre }}</h1>
+    <p class="cargo">{{ S.persona.cargo|t(lang) }}</p>
+    <p class="frase">{{ S.persona.frase|t(lang) }}</p>
+    {% if pr.url %}<a class="proyecto" href="{{ pr.url }}">{% else %}<div class="proyecto">{% endif %}
+      <span class="eti">{{ U.proyecto_reciente|t(lang) }} · {{ pr.acronimo }}</span>
+      <span class="proyecto-tit">{{ pr.titulo|t(lang) }}</span>
+      <span class="proyecto-meta">{{ pr.financia|t(lang) }} · {{ pr.referencia }}</span>
+      <span class="proyecto-ir">{% if pr.url %}{{ U.ver_proyecto|t(lang) }} →{% else %}<span class="pendiente">{{ U.url_pendiente|t(lang) }}</span>{% endif %}</span>
+    {% if pr.url %}</a>{% else %}</div>{% endif %}
+  </div>
+  <p class="portada-pie">{{ S.portada.pie|t(lang) }}</p>
+</section>
+
+<section class="band" id="lineas" aria-labelledby="t-lineas">
+  <h2 id="t-lineas" class="sec">{{ U.lineas_titulo|t(lang) }}</h2>
+  <ul class="lineas">
+  {%- for l in S.lineas %}
+    <li class="linea">
+      {{ foto(l.imagen, "", "(max-width:700px) 100vw, 33vw", cls="linea-foto") }}
+      <h3>{{ l.nombre|t(lang) }}</h3>
+      <p>{{ l.texto|t(lang) }}</p>
+      <p class="linea-enl">
+        <a href="publicaciones.html#{{ l.id }}">{{ U.ver_pubs_linea|t(lang) }} <span class="n">{{ conteo[l.id] }}</span></a>
+        {%- if l.id in pr.lineas %}
+        <span class="sep" aria-hidden="true">·</span> {{ U.proyectos|t(lang) }}: {{ enlace(pr.url, pr.acronimo) }}
+        {%- endif %}
+      </p>
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="band pubs" id="publicaciones" aria-labelledby="t-pubs">
+  <div class="pubs-lista">
+    <h2 id="t-pubs" class="sec">{{ U.pubs_titulo|t(lang) }}</h2>
+    <ol class="art">
+    {%- for p in recientes %}
+      <li>
+        <span class="año">{{ p.año }}</span>
+        <div>
+          <h3>{{ enlace(p.enlace, p.titulo) }}</h3>
+          <p class="rev">{{ p.revista or (U.sin_revista|t(lang)) }}{% if p.doi %} · <span class="doi">doi:{{ p.doi }}</span>{% endif %}</p>
+          {%- if p.video %}<p class="vid"><a href="{{ p.video }}">▶ {{ U.ver_video|t(lang) }}</a></p>{% endif %}
+          {%- if p.que_encontramos %}
+          <p class="qe"><strong>{{ U.que_encontramos|t(lang) }}</strong> {{ p.que_encontramos|t(lang) }}</p>
+          {%- endif %}
+        </div>
+      </li>
+    {%- endfor %}
+    </ol>
+    <a class="boton" href="publicaciones.html">{{ U.ver_todas|t(lang) }} ({{ P|length }}) →</a>
+  </div>
+  <aside class="impacto" aria-labelledby="t-imp">
+    <h2 id="t-imp" class="eti-g">{{ U.impacto|t(lang) }}</h2>
+    {%- for r in S.reconocimientos or [] %}
+    <div class="recon">
+      <p class="recon-tit">{{ r.titulo|t(lang) }}</p>
+      <p>{{ r.texto|t(lang) }}</p>
+      {% if r.url %}<a href="{{ r.url }}">{{ r.accion|t(lang) }} →</a>{% endif %}
+    </div>
+    {%- endfor %}
+    <div class="scroll">
+    <table>
+      <thead><tr><th scope="col">{{ U.fuente|t(lang) }}</th><th scope="col">{{ U.citas|t(lang) }}</th><th scope="col">{{ U.indice_h|t(lang) }}</th><th scope="col">{{ U.consulta|t(lang) }}</th></tr></thead>
+      <tbody>
+      {%- for m in S.metricas %}
+        <tr><th scope="row">{{ enlace(m.url, m.fuente) }}</th>
+        <td class="num">{{ m.citas if m.citas is not none else '—' }}</td>
+        <td class="num">{{ m.indice_h if m.indice_h is not none else '—' }}</td>
+        <td class="num">{{ m.fecha|fecha(lang) if m.fecha else '—' }}</td></tr>
+      {%- endfor %}
+      </tbody>
+    </table>
+    </div>
+
+  </aside>
+</section>
+
+<section class="band congresos" id="congresos" aria-labelledby="t-cong">
+  <h2 id="t-cong" class="sec">{{ U.congresos_titulo|t(lang) }}</h2>
+  <div class="cong">
+    <ul class="cifras">
+      <li><span class="cifra">{{ cstats.int }}</span> {{ U.c_int|t(lang) }}</li>
+      <li><span class="cifra">{{ cstats.nac }}</span> {{ U.c_nac|t(lang) }}</li>
+      <li><span class="cifra">{{ cstats.com }}</span> {{ U.c_com|t(lang) }}</li>
+      {% if cstats.inv %}<li><span class="cifra">{{ cstats.inv }}</span> {{ U.invitadas_titulo|t(lang)|lower }}</li>{% endif %}
+    </ul>
+    <div>
+      <h3 class="sub">{{ (U.invitadas_titulo if invitadas else U.recientes_c)|t(lang) }}</h3>
+      <ol class="art">
+      {%- for c in (invitadas or C)[:4] %}
+        <li><span class="año">{{ c.año }}</span><div>
+          {%- set pi = c.ponencia_invitada if c.ponencia_invitada is not string else [c.ponencia_invitada] %}
+          {%- if pi and pi|length == 1 %}<h4>{{ pi[0] }}</h4>
+          <p class="rev">{{ c.nombre }} · {{ U.ambitos[c.ambito]|t(lang) }}</p>
+          {%- else %}<h4>{{ c.nombre }}</h4>
+          <p class="rev">{% if pi %}{{ pi|length }} {{ U.invitadas_titulo|t(lang)|lower }} · {% endif %}{{ U.ambitos[c.ambito]|t(lang) }}</p>{% endif %}
+        </div></li>
+      {%- endfor %}
+      </ol>
+      <a class="boton" href="congresos.html">{{ U.ver_todos_c|t(lang) }} →</a>
+    </div>
+  </div>
+</section>
+
+<section class="band gastro" id="gastronomia" aria-labelledby="t-gastro">
+  {%- set g = S.gastronomia %}
+  <div class="gastro-foto">
+    {% if g.imagen %}{{ foto(g.imagen, g.destacado.titulo, "(max-width:800px) 100vw, 55vw") }}
+    {% else %}<div class="hueco"><span>{{ U.foto_pendiente|t(lang) }}</span></div>{% endif %}
+  </div>
+  <div class="gastro-txt">
+    <h2 id="t-gastro" class="sec">{{ U.gastro_titulo|t(lang) }}</h2>
+    <p class="intro">{{ g.intro|t(lang) }}</p>
+    <article class="gastro-dest">
+      <p class="eti">{{ g.destacado.tipo|t(lang) }}</p>
+      <h3>{{ enlace(g.destacado.url, g.destacado.titulo) }}</h3>
+      <p>{{ g.destacado.entradilla|t(lang) }}</p>
+      <p class="rev">{{ g.destacado.medio }}</p>
+      {% if g.destacado.url %}<a class="boton" href="{{ g.destacado.url }}">{{ U.leer_articulo|t(lang) }} →</a>{% endif %}
+      {%- set gv = video_doi.get(g.destacado.url.replace('https://doi.org/','')) if g.destacado.url else none %}
+      {% if gv %}<a class="vid-b" href="{{ gv }}">▶ {{ U.ver_video|t(lang) }}</a>{% endif %}
+    </article>
+  </div>
+  <ul class="gastro-mas">
+  {%- for e in g.entradas %}
+    <li><span class="eti">{{ e.formato|t(lang) }}</span>
+      <span class="{{ '' if e.url else 'pendiente' }}">{{ e.titulo|t(lang) }}</span>
+      {%- if e.medio %}<span class="rev">{{ e.medio }}{% if e.fecha %} · {{ e.fecha|fecha(lang) }}{% endif %}</span>{% endif %}
+      {%- if e.url %}<a href="{{ e.url }}">{{ e.accion|t(lang) }} →</a>{% endif %}
+    </li>
+  {%- endfor %}
+  </ul>
+</section>
+
+<section class="band" id="divulgacion" aria-labelledby="t-divul">
+  <h2 id="t-divul" class="sec">{{ U.divul_titulo|t(lang) }}</h2>
+  <div class="divul">
+    {% if S.divulgacion_imagen %}<figure class="divul-foto">
+      {{ foto(S.divulgacion_imagen, S.divulgacion_pie|t(lang), "(max-width:820px) 100vw, 40vw") }}
+      <figcaption>{{ S.divulgacion_pie|t(lang) }}</figcaption>
+    </figure>{% endif %}
+    <div>
+      <h3 class="sub">{{ U.en_medios|t(lang) }}</h3>
+      {% if divul %}
+      <ul class="divul-lista">
+      {%- for d in divul %}
+        <li><span class="eti">{{ U.formatos[d.formato]|t(lang) }} · {{ d.medio }} · {{ d.fecha|fecha(lang) }}</span>
+          <h4>{{ enlace(d.url, d.titulo|t(lang)) }}</h4>
+          {% if d.url %}<a class="accion" href="{{ d.url }}">{{ (d.accion or U.acciones[d.formato])|t(lang) }} →</a>{% endif %}</li>
+      {%- endfor %}
+      </ul>
+      {% else %}<p class="pendiente vacio">{{ U.divul_vacio|t(lang) }}</p>{% endif %}
+    </div>
+  </div>
+  <div class="divul-vid">
+      <h3 class="sub">{{ U.videos_titulo|t(lang) }}</h3>
+      <ul class="vids">
+      {%- for p in videos %}
+        <li><a href="{{ p.video }}"><span class="play" aria-hidden="true">▶</span><span>{{ p.titulo }}</span></a><span class="rev">{{ p.revista }} · {{ p.año }}</span></li>
+      {%- endfor %}
+      </ul>
+    </div>
+  <div class="divul-art">
+    <div>
+      <h3 class="sub">{{ U.art_divul|t(lang) }}</h3>
+      <p class="intro">{{ U.art_divul_intro|t(lang) }}</p>
+      <ol class="art">
+      {%- for d in D[:3] %}
+        <li><span class="año">{{ d.año }}</span>
+          <div><h4>{{ enlace(d.url, d.titulo) }}</h4>
+          <p class="rev">{{ d.medio }} · {{ U.publicos[d.publico]|t(lang) }}</p></div></li>
+      {%- endfor %}
+      </ol>
+      <a class="boton" href="divulgacion.html">{{ U.ver_todos_divul|t(lang) }} ({{ D|length }}) →</a>
+    </div>
+    <aside class="blog">
+      <p>{{ U.blog|t(lang) }}</p>
+      <a class="boton" href="{{ S.blog }}">{{ U.ir_blog|t(lang) }}: goatscience.ulpgc.es →</a>
+    </aside>
+  </div>
+</section>
+
+<section class="band docencia" id="docencia" aria-labelledby="t-doc">
+  <h2 id="t-doc" class="sec">{{ U.docencia_titulo|t(lang) }}</h2>
+
+  <div class="doc-a">
+    <div>
+      <h3 class="sub">{{ U.asignaturas_t|t(lang) }}</h3>
+      <ul class="asig">
+      {%- for a in S.asignaturas %}
+        <li><h4>{{ a.nombre }}</h4>
+          <p class="rev">{{ a.titulacion|t(lang) }}</p>
+          <p>{{ a.texto|t(lang) }}</p>
+          {% if a.url %}<a href="{{ a.url }}">{{ U.guia|t(lang) }} →</a>{% endif %}</li>
+      {%- endfor %}
+      </ul>
+    </div>
+    <div>
+      <h3 class="sub">{{ U.formperm_t|t(lang) }}</h3>
+      <ul class="fperm">
+      {%- for f in S.formacion_permanente %}
+        <li><span class="eti">{{ f.programa|t(lang) }}</span>
+          {% if f.url %}<a href="{{ f.url }}">{{ f.curso|t(lang) }}</a>{% else %}<span class="curso">{{ f.curso|t(lang) }}</span>{% endif %}</li>
+      {%- endfor %}
+      </ul>
+    </div>
+  </div>
+
+  <div class="doc-b">
+    <h3 class="sub">{{ U.investigadores_t|t(lang) }}</h3>
+    <div class="doc-b-in">
+      <div>
+        <p class="tesis-n"><span class="cifra">{{ F.tesis|length }}</span> {{ U.tesis_dirigidas|t(lang) }}</p>
+        <ol class="art">
+        {%- for x in F.tesis %}
+          <li><span class="año">{{ x.año }}</span><div><h4>{{ enlace(x.url, x.titulo) }}</h4><p class="rev"><span class="{{ 'pendiente' if x.autor.startswith('[') }}">{{ x.autor }}</span>{% if x.universidad %} · {{ x.universidad }}{% endif %}</p></div></li>
+        {%- endfor %}
+        </ol>
+      </div>
+      <div>
+        <p class="tft-t">{{ U.tft_recientes|t(lang) }}</p>
+        <ul class="tft">
+        {%- for x in F.trabajos_fin %}
+          <li><span class="eti">{{ U.tipos_tft[x.tipo]|t(lang) }} · {{ x.año }}</span>{{ enlace(x.url, x.titulo) }}</li>
+        {%- endfor %}
+        </ul>
+      </div>
+    </div>
+    <p class="estud">{{ U.estudiantes|t(lang) }} <a href="mailto:{{ S.persona.correo }}">{{ S.persona.correo }}</a></p>
+  </div>
+
+  <div class="doc-c">
+    <h3 class="sub">{{ U.innovacion_t|t(lang) }}</h3>
+    <p class="intro">{{ U.docencia_intro|t(lang) }}</p>
+    <ul class="sims">
+    {%- for d in S.docencia %}
+      <li>
+        <h4>{{ d.titulo|t(lang) }}</h4>
+        <p>{{ d.texto|t(lang) }}</p>
+        <p class="sim-enl">
+          <a class="boton" href="{{ d.url }}">{{ U.abrir_sim|t(lang) }} →</a>
+          {% if d.codigo %}<a href="{{ d.codigo }}">{{ U.codigo|t(lang) }}</a>{% endif %}
+          {% if d.doi %}<a href="https://doi.org/{{ d.doi }}">DOI {{ d.doi }}</a>{% endif %}
+        </p>
+      </li>
+    {%- endfor %}
+    </ul>
+    {% if com_doc %}
+    <p class="tft-t">{{ U.com_docentes|t(lang) }}</p>
+    <ul class="tft">
+    {%- for c in com_doc %}{% for m in c.comunicaciones %}
+      <li><span class="eti">{{ c.nombre }} · {{ c.año }}</span>{{ enlace(m.url, m.titulo) }}</li>
+    {%- endfor %}{% endfor %}
+    </ul>
+    {% endif %}
+  </div>
+</section>
+
+<section class="band iga" id="iga" aria-labelledby="t-iga">
+  <div class="iga-foto">{{ foto(S.iga.imagen, S.persona.nombre_completo, "(max-width:700px) 60vw, 320px") }}</div>
+  <div class="iga-txt">
+    <p class="eti">IGA · 2026–2030</p>
+    <h2 id="t-iga">{{ U.iga_titulo|t(lang) }}</h2>
+    <p>{{ S.iga.texto|t(lang) }}</p>
+    <a class="boton claro" href="{{ S.iga.url }}">{{ U.iga_enlace|t(lang) }} →</a>
+  </div>
+</section>
+
+<section class="band sobre" id="sobre-mi" aria-labelledby="t-sobre">
+  {%- set sm = S.sobre_mi %}
+  <div class="sobre-ret">{{ foto(sm.retrato, S.persona.nombre_completo, "220px") }}</div>
+  <div class="sobre-txt">
+    <h2 id="t-sobre" class="sec">{{ U.sobre_titulo|t(lang) }}</h2>
+    {% for par in sm.bio|t(lang) %}<p>{{ par }}</p>{% endfor %}
+    <dl class="datos">
+      <dt>{{ U.afiliacion|t(lang) }}</dt><dd>{{ sm.afiliacion|t(lang) }}</dd>
+      <dt>{{ U.contacto|t(lang) }}</dt><dd><a href="mailto:{{ S.persona.correo }}">{{ S.persona.correo }}</a></dd>
+      <dt>ORCID</dt><dd><a href="{{ S.persona.orcid }}">0000-0002-4426-0678</a></dd>
+    </dl>
+  </div>
+  <figure class="sobre-extra">
+    {{ foto(sm.foto_extra, sm.pie_extra|t(lang), "(max-width:800px) 100vw, 30vw") }}
+    <figcaption>{{ sm.pie_extra|t(lang) }}</figcaption>
+  </figure>
+</section>
+{% endblock %}

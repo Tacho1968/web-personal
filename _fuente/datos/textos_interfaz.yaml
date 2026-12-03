@@ -1,0 +1,107 @@
+# Textos fijos de la interfaz (menús, botones, títulos de sección).
+nav_lineas: {es: Investigación, en: Research, zh: 研究}
+nav_pubs: {es: Publicaciones, en: Publications, zh: 论文}
+nav_gastro: {es: Gastronomía, en: Gastronomy, zh: 美食}
+nav_divul: {es: Divulgación, en: Outreach, zh: 科普}
+nav_docencia: {es: Docencia, en: Teaching, zh: 教学}
+nav_iga: {es: IGA, en: IGA, zh: IGA}
+nav_sobre: {es: Sobre mí, en: About, zh: 关于我}
+nav_contacto: {es: Contacto, en: Contact, zh: 联系}
+saltar: {es: Saltar al contenido, en: Skip to content, zh: 跳到正文}
+menu: {es: Menú principal, en: Main menu, zh: 主菜单}
+idioma: {es: Idioma, en: Language, zh: 语言}
+proyecto_reciente: {es: Proyecto más reciente, en: Latest project, zh: 最新项目}
+ver_proyecto: {es: Ver el proyecto, en: View the project, zh: 查看项目}
+url_pendiente: {es: "[URL del proyecto]", en: "[Project URL]", zh: "[项目网址]"}
+lineas_titulo: {es: Líneas de investigación, en: Research lines, zh: 研究方向}
+ver_pubs_linea: {es: Publicaciones, en: Publications, zh: 论文}
+proyectos: {es: Proyecto, en: Project, zh: 项目}
+pubs_titulo: {es: Publicaciones recientes, en: Recent publications, zh: 最新论文}
+que_encontramos: {es: "¿Qué encontramos?", en: "What did we find?", zh: "我们发现了什么？"}
+leer_articulo: {es: Leer el artículo, en: Read the article, zh: 阅读论文}
+ver_todas: {es: Ver todas las publicaciones, en: See all publications, zh: 查看全部论文}
+impacto: {es: Impacto científico, en: Scientific impact, zh: 学术影响}
+fuente: {es: Fuente, en: Source, zh: 来源}
+citas: {es: Citas, en: Citations, zh: 引用}
+indice_h: {es: Índice h, en: h-index, zh: h指数}
+consulta: {es: Consulta, en: Checked, zh: 查询日期}
+gastro_titulo: {es: Gastronomía, en: Gastronomy, zh: 美食}
+foto_pendiente: {es: "[Fotografía protagonista de gastronomía]", en: "[Lead gastronomy photograph]", zh: "[美食主图]"}
+divul_titulo: {es: Divulgación, en: Outreach, zh: 科普}
+divul_vacio: {es: "[Entrevistas, radio, pódcast, vídeos y charlas: pendiente de añadir]", en: "[Interviews, radio, podcasts, videos and talks: to be added]", zh: "[采访、广播、播客、视频与讲座：待添加]"}
+blog: {es: "Cada semana resumo un artículo de ciencia caprina en el blog Goat Science.", en: "Every week I summarise a goat science paper on the Goat Science blog.", zh: "我每周在Goat Science博客上解读一篇山羊科学论文。"}
+ir_blog: {es: Ir al blog, en: Go to the blog, zh: 访问博客}
+acciones:
+  noticia: {es: Leer la noticia, en: Read the news story, zh: 阅读新闻}
+  articulo: {es: Leer artículo, en: Read article, zh: 阅读文章}
+  entrevista: {es: Leer entrevista, en: Read interview, zh: 阅读采访}
+  radio: {es: Escuchar entrevista, en: Listen to interview, zh: 收听采访}
+  podcast: {es: Escuchar pódcast, en: Listen to podcast, zh: 收听播客}
+  video: {es: Ver vídeo, en: Watch video, zh: 观看视频}
+  conferencia: {es: Ver charla, en: Watch talk, zh: 观看讲座}
+docencia_titulo: {es: Docencia, en: Teaching, zh: 教学}
+docencia_intro: {es: Modelos 3D que uso en clase. Funcionan en el navegador., en: 3D models I use in class. They run in the browser., zh: 我在课堂上使用的三维模型，可直接在浏览器中运行。}
+abrir_sim: {es: Abrir el simulador, en: Open the simulator, zh: 打开模拟器}
+codigo: {es: Código fuente, en: Source code, zh: 源代码}
+iga_titulo: {es: International Goat Association, en: International Goat Association, zh: 国际山羊协会}
+iga_enlace: {es: Junta directiva de la IGA, en: IGA Board of Directors, zh: IGA理事会}
+sobre_titulo: {es: Sobre mí, en: About me, zh: 关于我}
+afiliacion: {es: Afiliación, en: Affiliation, zh: 单位}
+contacto: {es: Contacto, en: Contact, zh: 联系方式}
+archivo_titulo: {es: Publicaciones científicas, en: Scientific publications, zh: 学术论文}
+archivo_intro: {es: Artículos en revistas científicas ordenados por fecha. Pulsa un título para ir a la publicación original., en: Journal articles by date. Click a title to go to the original publication., zh: 按日期排列的期刊论文。点击标题即可查看原文。}
+filtro_año: {es: Año, en: Year, zh: 年份}
+filtro_linea: {es: Línea, en: Line, zh: 方向}
+todas: {es: Todas, en: All, zh: 全部}
+todos: {es: Todos, en: All, zh: 全部}
+mostrando: {es: artículos, en: articles, zh: 篇论文}
+sin_revista: {es: "[Nombre de la revista]", en: "[Journal name]", zh: "[期刊名称]"}
+volver: {es: Volver al inicio, en: Back to home, zh: 返回首页}
+pie_datos: {es: Publicaciones importadas de ORCID., en: Publications imported from ORCID., zh: 论文数据来自ORCID。}
+formatos:
+  articulo: {es: Artículo, en: Article, zh: 文章}
+  noticia: {es: Noticia, en: News, zh: 新闻}
+  entrevista: {es: Entrevista, en: Interview, zh: 采访}
+  radio: {es: Radio, en: Radio, zh: 广播}
+  podcast: {es: Pódcast, en: Podcast, zh: 播客}
+  video: {es: Vídeo, en: Video, zh: 视频}
+  conferencia: {es: Charla, en: Talk, zh: 讲座}
+en_medios: {es: En los medios, en: In the media, zh: 媒体报道}
+art_divul: {es: Artículos de divulgación, en: Popular and trade articles, zh: 科普文章}
+art_divul_intro: {es: "Artículos que escribo para ganaderos, veterinarios y el público general.", en: "Articles I write for farmers, veterinarians and the general public (in Spanish).", zh: "我为养殖者、兽医和公众撰写的文章（西班牙语）。"}
+ver_todos_divul: {es: Ver todos los artículos de divulgación, en: See all popular articles, zh: 查看全部科普文章}
+filtro_publico: {es: Público, en: Audience, zh: 读者}
+publicos:
+  general: {es: Público general, en: General public, zh: 公众}
+  sector: {es: Sector ganadero y veterinario, en: Livestock and veterinary sector, zh: 畜牧与兽医行业}
+nav_congresos: {es: Congresos, en: Conferences, zh: 学术会议}
+congresos_titulo: {es: Congresos, en: Conferences, zh: 学术会议}
+congresos_intro: {es: "Congresos nacionales e internacionales en los que he presentado trabajos, con las ponencias invitadas destacadas.", en: "National and international conferences where I have presented work, with invited talks highlighted.", zh: "我曾发表研究成果的国内与国际学术会议，特邀报告已突出显示。"}
+c_int: {es: congresos internacionales, en: international conferences, zh: 场国际会议}
+c_nac: {es: congresos nacionales, en: national conferences, zh: 场国内会议}
+c_com: {es: comunicaciones, en: presentations, zh: 篇会议报告}
+invitada: {es: Ponencia invitada, en: Invited talk, zh: 特邀报告}
+invitadas_titulo: {es: Ponencias invitadas, en: Invited talks, zh: 特邀报告}
+recientes_c: {es: Congresos recientes, en: Recent conferences, zh: 近期会议}
+ver_todos_c: {es: Ver todos los congresos, en: See all conferences, zh: 查看全部会议}
+ambitos:
+  internacional: {es: Internacional, en: International, zh: 国际}
+  nacional: {es: Nacional, en: National, zh: 国内}
+filtro_ambito: {es: Ámbito, en: Scope, zh: 范围}
+n_com: {es: comunicaciones, en: presentations, zh: 篇报告}
+n_com1: {es: comunicación, en: presentation, zh: 篇报告}
+videos_titulo: {es: Vídeos resumen de artículos, en: Video summaries of papers, zh: 论文视频摘要}
+ver_video: {es: Ver vídeo resumen, en: Watch video summary, zh: 观看视频摘要}
+congresos_vacio: {es: "[Congresos pendientes]", en: "[Conferences pending]", zh: "[待补充]"}
+asignaturas_t: {es: Asignaturas, en: Courses, zh: 课程}
+formperm_t: {es: Formación permanente, en: Lifelong learning, zh: 继续教育}
+investigadores_t: {es: Formación de investigadores, en: Research training, zh: 科研人才培养}
+tesis_dirigidas: {es: tesis doctorales dirigidas, en: PhD theses supervised, zh: 篇指导的博士论文}
+tft_recientes: {es: TFG y TFM recientes, en: Recent bachelor's and master's theses, zh: 近期本科与硕士论文}
+tipos_tft:
+  tfg: {es: TFG, en: BSc thesis, zh: 本科论文}
+  tfm: {es: TFM, en: MSc thesis, zh: 硕士论文}
+innovacion_t: {es: Innovación docente, en: Teaching innovation, zh: 教学创新}
+com_docentes: {es: Comunicaciones en congresos de docencia, en: Talks at teaching conferences, zh: 教学会议报告}
+guia: {es: Guía docente, en: Course guide, zh: 课程指南}
+estudiantes: {es: "¿Quieres hacer tu TFG, TFM o tesis doctoral en alguna de mis líneas de investigación? Escríbeme a", en: "Would you like to do your bachelor's, master's or PhD thesis in one of my research lines? Write to me at", zh: "想在我的研究方向完成本科、硕士或博士论文吗？请发邮件至"}

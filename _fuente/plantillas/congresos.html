@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+{% block titulo %}{{ U.congresos_titulo|t(lang) }} · {{ S.persona.nombre }}{% endblock %}
+{% block contenido %}
+<section class="band archivo">
+  <p><a href="index.html">← {{ U.volver|t(lang) }}</a></p>
+  <h1 class="sec">{{ U.congresos_titulo|t(lang) }}</h1>
+  <p class="intro">{{ U.congresos_intro|t(lang) }}</p>
+  <div class="filtros" role="group">
+    <label for="f-año">{{ U.filtro_año|t(lang) }}</label>
+    <select id="f-año">
+      <option value="">{{ U.todos|t(lang) }}</option>
+      {% for a in años_c %}<option>{{ a }}</option>{% endfor %}
+    </select>
+    <span class="f-eti" id="f-l-eti">{{ U.filtro_ambito|t(lang) }}</span>
+    <div class="chips" role="group" aria-labelledby="f-l-eti">
+      <button type="button" data-l="" aria-pressed="true">{{ U.todos|t(lang) }}</button>
+      {% for k, v in U.ambitos.items() %}<button type="button" data-l="{{ k }}" aria-pressed="false">{{ v|t(lang) }}</button>{% endfor %}<button type="button" data-l="invitada" aria-pressed="false">{{ U.invitadas_titulo|t(lang) }}</button>
+    </div>
+    <p class="cuenta" aria-live="polite"><span id="n">{{ C|length }}</span> {{ U.congresos_titulo|t(lang)|lower }}</p>
+  </div>
+  {%- for a in años_c %}
+  <section class="grupo" data-y="{{ a }}">
+    <h2 class="año-g">{{ a }}</h2>
+    <ol class="art congs">
+    {%- for c in C if c.año == a %}
+      {%- set n = (c.comunicaciones or [])|length %}
+      <li data-l="{{ c.ambito }}{{ ' invitada' if c.ponencia_invitada }}"><div>
+        <h3>{{ c.nombre }}</h3>
+        <p class="rev"><span class="chip">{{ U.ambitos[c.ambito]|t(lang) }}</span>{% if c.ponencia_invitada %} <span class="chip inv">{{ U.invitada|t(lang) }}</span>{% endif %} {{ n }} {{ (U.n_com1 if n == 1 else U.n_com)|t(lang) }}</p>
+        {%- set pi = c.ponencia_invitada if c.ponencia_invitada is not string else [c.ponencia_invitada] %}
+        {%- for x in pi or [] %}<p class="inv-tit">{{ x }}</p>{% endfor %}
+        {%- if n %}
+        <details><summary>{{ U.c_com|t(lang)|capitalize }}</summary>
+          <ul class="coms">{% for m in c.comunicaciones %}<li>{{ enlace(m.url, m.titulo) }}</li>{% endfor %}</ul>
+        </details>
+        {%- endif %}
+      </div></li>
+    {%- endfor %}
+    </ol>
+  </section>
+  {%- endfor %}
+</section>
+{% endblock %}
+{% block script %}<script src="{{ raiz }}js/archivo.js"></script>{% endblock %}
