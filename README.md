@@ -7,3 +7,5 @@ Web estática en español, inglés y chino. Plesk publica la raíz de este repos
 - **Generar la web:** `python3 _fuente/build.py` (requiere PyYAML y Jinja2). Escribe las páginas en la raíz.
 
 Contenido © Anastasio Argüello Henríquez.
+
+Publicación: cada `push` a `main` avisa a Plesk (webhook) y se despliega automáticamente en `httpdocs` de tacho.ulpgc.es.
